@@ -12,7 +12,7 @@ from texto import PDF  # noqa: E402
 
 # n: (título, página, rectángulo)
 AYUDAS = {
-    1: ("El anónimo", 50, (95, 15, 465, 435)),
+    1: ("El anónimo", 50, (112, 22, 428, 412)),
     2: ("Tarjeta de visita del Reparador", 62, (75, 530, 435, 760)),
     3: ("Anónimo sin terminar", 66, (290, 85, 580, 460)),
     4: ("Grabación", 68, (0, 40, 575, 775)),
@@ -20,7 +20,7 @@ AYUDAS = {
     6: ("Caja de cerillas", 89, (395, 420, 605, 725)),
     7: ("DNI de Sara Campoamor", 90, (25, 500, 565, 725)),
     8: ("Colgante", 88, (290, 500, 560, 768)),
-    9: ("Ficha médica de Rubén Cabañas", 100, (90, 240, 535, 520)),
+    9: ("Ficha médica de Rubén Cabañas", 100, (95, 274, 532, 470)),
     10: ("Afrodita films en las páginas amarillas", 111, (310, 68, 585, 262)),
     11: ("Agenda de Michele", 116, (15, 185, 485, 775)),
     12: ("El Rey de Amarillo", 120, (50, 0, 540, 785)),

@@ -37,6 +37,18 @@ Ediciones) para **La llamada de Cthulhu 7.ª edición**, completamente integrada
   efectos (teléfono, contestador, máquina de escribir, VHS, Polaroid, campana del ring…).
 - **Importación automática** en un mundo vacío y portada del mundo.
 
+## Capturas
+
+<p align="center">
+  <img src="docs/img/escena-direccion.webp" alt="Ejecutivas Fuencarral con la barra de MR- Dirección: música, efectos de la escena y figuras de Clara y el Gordo" width="100%">
+</p>
+
+| El libro en diarios, con las tiradas enlazadas | Ficha de CoC7 del Zorro |
+|---|---|
+| <img src="docs/img/diario-tiradas.webp" alt="Diario del Acto II con enlaces de tirada de CoC7"> | <img src="docs/img/ficha-carrasco.webp" alt="Ficha de investigador de Jesús Carrasco"> |
+| **Un clic en «Psicología (Extrema)»** abre la tirada de CoC7 | **Las 14 ayudas de juego**, listas para mostrar |
+| <img src="docs/img/tirada-psicologia.webp" alt="Tirada de Psicología lanzada desde el diario"> | <img src="docs/img/ayuda-de-juego.webp" alt="Ayuda 9: ficha médica de Rubén Cabañas"> |
+
 ## Con MR- Dirección
 
 La barra de dirección viene configurada escena a escena: música, efectos propios de cada lugar, reparto de figuras, ayudas de juego y el
@@ -46,7 +58,9 @@ capítulo que toca leer. Motivos con fundido cruzado (investigación, tensión, 
 ## Instalación
 
 1. Sistema **Call of Cthulhu 7th Edition** (8.x) y, recomendado, **MR- Dirección**.
-2. Copia la carpeta del módulo en `Data/modules/mr-reputacion-castineira` y actívalo en el mundo.
+2. Descarga `mr-reputacion-castineira.zip` de la [última release](https://github.com/ManuRomera/mr-reputacion-castineira/releases/latest)
+   y descomprímelo en `Data/modules/mr-reputacion-castineira` (el repositorio es privado: la URL del manifiesto solo funciona con sesión
+   en GitHub, así que Foundry no puede instalarlo por URL). Actívalo en el mundo.
 3. En un mundo vacío la aventura se importa sola; si no, el módulo pregunta. Empieza por el diario **00 · Cómo usar este módulo**.
 
 ## Reconstruir
