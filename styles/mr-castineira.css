@@ -1,0 +1,60 @@
+/* MR- La reputación del señor Castiñeira
+   1) Diarios: el sistema CoC7 ya da el estilo de aventura (css-adventure-entry); aquí solo los detalles propios.
+   2) Piel «Madrid, 1986» para fichas, tarjetas de tirada y diálogos de CoC7 (ajuste de cliente «piel»), clara u oscura según el tema. */
+
+:root {
+  --mrc-papel: #efe6d2;
+  --mrc-papel-2: #e4d6b8;
+  --mrc-tinta: #241b12;
+  --mrc-ocre: #b8860b;
+  --mrc-ocre-2: #8a6410;
+  --mrc-rojo: #7a1f22;
+  --mrc-linea: rgba(60, 40, 15, .28);
+}
+.theme-dark, body.theme-dark {
+  --mrc-papel: #1e1913;
+  --mrc-papel-2: #2a2219;
+  --mrc-tinta: #eadfc8;
+  --mrc-ocre: #d6aa3c;
+  --mrc-ocre-2: #b88a24;
+  --mrc-rojo: #c0484c;
+  --mrc-linea: rgba(214, 170, 60, .25);
+}
+
+/* ---------- diarios ---------- */
+.journal-entry-page p.mrc-lugar { font-weight: bold; border-left: 3px solid var(--mrc-ocre); padding-left: .5em; }
+.journal-entry-page p.mrc-lema { font-style: italic; color: var(--mrc-ocre-2); font-size: 1.05em; }
+.journal-entry-page p.mrc-stat { font-family: "Courier New", monospace; font-size: .92em; background: rgba(184, 134, 11, .08); padding: .4em .6em; border-radius: 3px; }
+.journal-entry-page.image figure img, .journal-entry-page.image img { box-shadow: 0 6px 24px rgba(0, 0, 0, .45); }
+
+/* ---------- piel de CoC7 ---------- */
+body.mrc-piel-on .mrc-piel.coc7.sheet .window-content,
+body.mrc-piel-on .mrc-piel.coc7.sheetV2 .window-content,
+body.mrc-piel-on .mrc-piel.coc7.dialog .window-content {
+  background: linear-gradient(180deg, var(--mrc-papel), var(--mrc-papel-2));
+  color: var(--mrc-tinta);
+}
+body.mrc-piel-on .mrc-piel.coc7 .window-header {
+  background: linear-gradient(90deg, #1a140e, #3a2a14);
+  color: #f3e6c4;
+  border-bottom: 2px solid var(--mrc-ocre);
+}
+body.mrc-piel-on .mrc-piel.coc7 .window-header .window-title { letter-spacing: .04em; }
+body.mrc-piel-on .mrc-piel.coc7 .sheet-tabs a.active,
+body.mrc-piel-on .mrc-piel.coc7 nav.tabs a.active,
+body.mrc-piel-on .mrc-piel.coc7 nav.sheet-tabs .item.active { color: var(--mrc-rojo); text-shadow: none; border-bottom: 2px solid var(--mrc-ocre); }
+body.mrc-piel-on .mrc-piel.coc7 h1, body.mrc-piel-on .mrc-piel.coc7 h2, body.mrc-piel-on .mrc-piel.coc7 h3 { color: var(--mrc-tinta); border-color: var(--mrc-linea); }
+body.mrc-piel-on .mrc-piel.coc7 button:not(.header-control):hover { border-color: var(--mrc-ocre); box-shadow: 0 0 6px rgba(184, 134, 11, .5); }
+
+/* tarjetas del chat */
+body.mrc-piel-on .chat-message.mrc-piel {
+  background: linear-gradient(180deg, var(--mrc-papel), var(--mrc-papel-2));
+  border: 1px solid var(--mrc-linea);
+  border-left: 4px solid var(--mrc-ocre);
+  color: var(--mrc-tinta);
+}
+body.mrc-piel-on .chat-message.mrc-piel .message-header { border-bottom: 1px dashed var(--mrc-linea); }
+body.mrc-piel-on .chat-message.mrc-piel .dice-total { border-color: var(--mrc-ocre); }
+
+/* enlaces de tirada de CoC7 dentro de los diarios del módulo */
+.journal-entry-page a.coc7-link { border-color: var(--mrc-ocre); }

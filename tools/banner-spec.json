@@ -1,0 +1,212 @@
+[
+ {
+  "src": "art_src/raw/escena-00-portada.png",
+  "focus": 0.5,
+  "accent": [
+   214,
+   170,
+   60
+  ],
+  "kicker": "Madrid · julio de 1986",
+  "title": [
+   "LA REPUTACIÓN",
+   "DEL SEÑOR CASTIÑEIRA"
+  ],
+  "subtitle": [
+   "Género negro y Mitos de Cthulhu"
+  ],
+  "upper_subtitle": true,
+  "subtitle_track": 0.006,
+  "tagline": [
+   "Aventura para La llamada de Cthulhu 7.ª ed. · CoC7 · Foundry VTT v13 · MR- Dirección"
+  ],
+  "fonts": {
+   "kicker": [
+    "/System/Library/Fonts/Supplemental/AmericanTypewriter.ttc",
+    1
+   ],
+   "title": [
+    "/System/Library/Fonts/Supplemental/Impact.ttf",
+    0
+   ],
+   "subtitle": [
+    "/System/Library/Fonts/Supplemental/AmericanTypewriter.ttc",
+    1
+   ],
+   "tagline": [
+    "/System/Library/Fonts/Supplemental/AmericanTypewriter.ttc",
+    0
+   ]
+  },
+  "colors": {
+   "kicker": [
+    214,
+    170,
+    60
+   ],
+   "title": [
+    240,
+    232,
+    214
+   ],
+   "subtitle": [
+    214,
+    170,
+    60
+   ],
+   "tagline": [
+    225,
+    215,
+    195
+   ]
+  },
+  "title_max": 0.17,
+  "title_track": 0.01,
+  "title_lead": 1.0,
+  "out": "docs/img/banner.webp",
+  "size": [
+   1600,
+   560
+  ]
+ },
+ {
+  "src": "art_src/raw/escena-00-portada.png",
+  "focus": 0.5,
+  "accent": [
+   214,
+   170,
+   60
+  ],
+  "kicker": "Madrid · julio de 1986",
+  "title": [
+   "LA REPUTACIÓN",
+   "DEL SEÑOR CASTIÑEIRA"
+  ],
+  "subtitle": [
+   "Género negro y Mitos de Cthulhu"
+  ],
+  "upper_subtitle": true,
+  "subtitle_track": 0.006,
+  "tagline": [
+   "Aventura para La llamada de Cthulhu 7.ª ed. · CoC7 · Foundry VTT v13 · MR- Dirección"
+  ],
+  "fonts": {
+   "kicker": [
+    "/System/Library/Fonts/Supplemental/AmericanTypewriter.ttc",
+    1
+   ],
+   "title": [
+    "/System/Library/Fonts/Supplemental/Impact.ttf",
+    0
+   ],
+   "subtitle": [
+    "/System/Library/Fonts/Supplemental/AmericanTypewriter.ttc",
+    1
+   ],
+   "tagline": [
+    "/System/Library/Fonts/Supplemental/AmericanTypewriter.ttc",
+    0
+   ]
+  },
+  "colors": {
+   "kicker": [
+    214,
+    170,
+    60
+   ],
+   "title": [
+    240,
+    232,
+    214
+   ],
+   "subtitle": [
+    214,
+    170,
+    60
+   ],
+   "tagline": [
+    225,
+    215,
+    195
+   ]
+  },
+  "title_max": 0.17,
+  "title_track": 0.01,
+  "title_lead": 1.0,
+  "out": "assets/cover.webp",
+  "size": [
+   1280,
+   720
+  ]
+ },
+ {
+  "src": "art_src/raw/escena-00-portada.png",
+  "focus": 0.5,
+  "accent": [
+   214,
+   170,
+   60
+  ],
+  "kicker": "Madrid · julio de 1986",
+  "title": [
+   "LA REPUTACIÓN",
+   "DEL SEÑOR CASTIÑEIRA"
+  ],
+  "subtitle": [
+   "Género negro y Mitos de Cthulhu"
+  ],
+  "upper_subtitle": true,
+  "subtitle_track": 0.006,
+  "tagline": [
+   "Aventura para La llamada de Cthulhu 7.ª ed. · CoC7 · Foundry VTT v13 · MR- Dirección"
+  ],
+  "fonts": {
+   "kicker": [
+    "/System/Library/Fonts/Supplemental/AmericanTypewriter.ttc",
+    1
+   ],
+   "title": [
+    "/System/Library/Fonts/Supplemental/Impact.ttf",
+    0
+   ],
+   "subtitle": [
+    "/System/Library/Fonts/Supplemental/AmericanTypewriter.ttc",
+    1
+   ],
+   "tagline": [
+    "/System/Library/Fonts/Supplemental/AmericanTypewriter.ttc",
+    0
+   ]
+  },
+  "colors": {
+   "kicker": [
+    214,
+    170,
+    60
+   ],
+   "title": [
+    240,
+    232,
+    214
+   ],
+   "subtitle": [
+    214,
+    170,
+    60
+   ],
+   "tagline": [
+    225,
+    215,
+    195
+   ]
+  },
+  "title_max": 0.17,
+  "title_track": 0.01,
+  "title_lead": 1.0,
+  "out": "docs/img/social.png",
+  "size": [
+   1280,
+   640
+  ]
+ }
+]

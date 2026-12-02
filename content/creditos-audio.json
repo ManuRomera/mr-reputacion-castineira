@@ -1,0 +1,322 @@
+{
+ "musica": [
+  {
+   "clave": "tema-madrid-1986",
+   "titulo": "Undercover Vampire Policeman",
+   "disco": "Undercover Vampire Policeman"
+  },
+  {
+   "clave": "la-tormenta",
+   "titulo": "Cylinder Four",
+   "disco": "Cylinders"
+  },
+  {
+   "clave": "el-despacho",
+   "titulo": "What Does Anybody Know About Anything",
+   "disco": "Direct to Video"
+  },
+  {
+   "clave": "calabozos",
+   "titulo": "NirvanaVEVO",
+   "disco": "Undercover Vampire Policeman"
+  },
+  {
+   "clave": "barra-de-bar",
+   "titulo": "John Stockton Slow Drag",
+   "disco": "Undercover Vampire Policeman"
+  },
+  {
+   "clave": "el-ring",
+   "titulo": "But Enough About Me, Bill Paxton",
+   "disco": "Direct to Video"
+  },
+  {
+   "clave": "hemeroteca",
+   "titulo": "I Need to Start Writing Things Down",
+   "disco": "The Dark Glow of the Mountains"
+  },
+  {
+   "clave": "galerias-milan",
+   "titulo": "The 49th Street Galleria",
+   "disco": "Undercover Vampire Policeman"
+  },
+  {
+   "clave": "recreativos",
+   "titulo": "Air Hockey Saloon",
+   "disco": "Vendaface"
+  },
+  {
+   "clave": "casa-del-celador",
+   "titulo": "Cylinder Two",
+   "disco": "Cylinders"
+  },
+  {
+   "clave": "la-sierra",
+   "titulo": "The House Glows With Almost No Help",
+   "disco": "The Dark Glow of the Mountains"
+  },
+  {
+   "clave": "pink-diamond",
+   "titulo": "The Temperature of the Air on the Bow of the Kaleetan",
+   "disco": "Undercover Vampire Policeman"
+  },
+  {
+   "clave": "venta-montero",
+   "titulo": "That Hopeful Future Is All I've Ever Known",
+   "disco": "Music from Neptune Flux"
+  },
+  {
+   "clave": "iglesia",
+   "titulo": "Brethren Arise",
+   "disco": "The Dark Glow of the Mountains"
+  },
+  {
+   "clave": "sanatorio",
+   "titulo": "I Am Running Down the Long Hallway of Viewmont Elementary",
+   "disco": "I Am a Man Who Will Fight for Your Honor"
+  },
+  {
+   "clave": "el-penta",
+   "titulo": "I Want to Fall in Love on Snapchat",
+   "disco": "Direct to Video"
+  },
+  {
+   "clave": "anatomico-forense",
+   "titulo": "The Theatrical Poster for Poltergeist III",
+   "disco": "Vendaface"
+  },
+  {
+   "clave": "almudena",
+   "titulo": "God Be With You Till We Meet Again",
+   "disco": "Direct to Video"
+  },
+  {
+   "clave": "afrodita-films",
+   "titulo": "Direct to Video",
+   "disco": "Direct to Video"
+  },
+  {
+   "clave": "residencia-castineira",
+   "titulo": "Your Mother's Daughter",
+   "disco": "Music from Neptune Flux"
+  },
+  {
+   "clave": "el-palacete",
+   "titulo": "The Dark Glow of the Mountains",
+   "disco": "The Dark Glow of the Mountains"
+  },
+  {
+   "clave": "carcosa",
+   "titulo": "Mario Bava Sleeps In a Little Later Than He Expected To",
+   "disco": "Vendaface"
+  },
+  {
+   "clave": "el-sueno",
+   "titulo": "Oxygen Garden",
+   "disco": "Divider"
+  },
+  {
+   "clave": "epilogo",
+   "titulo": "It's Always Too Late to Start Over",
+   "disco": "Direct to Video"
+  },
+  {
+   "clave": "calles-de-madrid",
+   "titulo": "Heliograph",
+   "disco": "Divider"
+  },
+  {
+   "clave": "motivo-investigacion",
+   "titulo": "To Hide Their Secrets",
+   "disco": "Music from Neptune Flux"
+  },
+  {
+   "clave": "motivo-tension",
+   "titulo": "There's Probably No Time",
+   "disco": "Undercover Vampire Policeman"
+  },
+  {
+   "clave": "motivo-persecucion",
+   "titulo": "I Am Running with Temporary Success from a Monstrous Vacuum in Pursuit",
+   "disco": "I Am a Man Who Will Fight for Your Honor"
+  },
+  {
+   "clave": "motivo-mitos",
+   "titulo": "Cylinder Seven",
+   "disco": "Cylinders"
+  },
+  {
+   "clave": "motivo-desposeidos",
+   "titulo": "Stories About the World That Once Was",
+   "disco": "Music from Neptune Flux"
+  },
+  {
+   "clave": "motivo-melancolia",
+   "titulo": "There Are Many Different Kinds of Love",
+   "disco": "Vendaface"
+  },
+  {
+   "clave": "motivo-pelea",
+   "titulo": "CGI Snake",
+   "disco": "Divider"
+  }
+ ],
+ "freesound": [
+  {
+   "clave": "tormenta",
+   "id": "376810",
+   "autor": "Alex_hears_things",
+   "titulo": "LONG THUNDER ROLLS AND HEAVY RAIN.wav"
+  },
+  {
+   "clave": "lluvia",
+   "id": "197213",
+   "autor": "ragamuffin",
+   "titulo": "city-night-rain-light"
+  },
+  {
+   "clave": "estatica",
+   "id": "637826",
+   "autor": "kyles",
+   "titulo": "static varied soft good for TV white noise.flac"
+  },
+  {
+   "clave": "organillo",
+   "id": "171406",
+   "autor": "klankbeeld",
+   "titulo": "barrel organ downtown 02.wav"
+  },
+  {
+   "clave": "tragaperras",
+   "id": "499767",
+   "autor": "felix.blume",
+   "titulo": "Slot machine in a small casino (Chile)"
+  },
+  {
+   "clave": "gentio-bar",
+   "id": "875485",
+   "autor": "geoffvt",
+   "titulo": "crowded-restaurant-background"
+  },
+  {
+   "clave": "fluorescente",
+   "id": "383657",
+   "autor": "deleted_user_7146007",
+   "titulo": "fluorescent-light-hum"
+  },
+  {
+   "clave": "neon",
+   "id": "118340",
+   "autor": "Julien_Matthey",
+   "titulo": "neon-light-buzz"
+  },
+  {
+   "clave": "gentio-combate",
+   "id": "486214",
+   "autor": "craigsmith",
+   "titulo": "R07-27-Sporting Event with Steady Cheers.wav"
+  },
+  {
+   "clave": "telefono",
+   "id": "275163",
+   "autor": "robotjay",
+   "titulo": "Phone Old Landline Ringing"
+  },
+  {
+   "clave": "contestador",
+   "id": "567315",
+   "autor": "TRP",
+   "titulo": "answering machine beeps clicks phone line hum april 95.wav"
+  },
+  {
+   "clave": "maquina-escribir",
+   "id": "334458",
+   "autor": "evsecrets",
+   "titulo": "Typing on a typewriter with ding at end of each line.wav"
+  },
+  {
+   "clave": "vhs",
+   "id": "702700",
+   "autor": "spottieleonard",
+   "titulo": "Sony SLV-N50 VCR Insert.wav"
+  },
+  {
+   "clave": "polaroid",
+   "id": "345906",
+   "autor": "satanicupsman",
+   "titulo": "Polaroid Taking Picture"
+  },
+  {
+   "clave": "campanas",
+   "id": "824588",
+   "autor": "TicAshfield",
+   "titulo": "St Peters Church, Kinver - Distant Tolling Bell"
+  },
+  {
+   "clave": "golpes-puerta",
+   "id": "119833",
+   "autor": "kbnevel",
+   "titulo": "DoorKnock_heavy.aif"
+  },
+  {
+   "clave": "coche",
+   "id": "573177",
+   "autor": "TRP",
+   "titulo": "Old car start idle revs pulls away rumble 180607.wav"
+  },
+  {
+   "clave": "campana-ring",
+   "id": "438626",
+   "autor": "craigsmith",
+   "titulo": "G39-09-Boxing Fight Bell.wav"
+  },
+  {
+   "clave": "disparo",
+   "id": "371440",
+   "autor": "morganpurkis",
+   "titulo": "single-pistol-gunshot-2"
+  },
+  {
+   "clave": "amartillar",
+   "id": "402790",
+   "autor": "acidsnowflake",
+   "titulo": "cocking-a-revolver"
+  },
+  {
+   "clave": "latido",
+   "id": "332819",
+   "autor": "loudernoises",
+   "titulo": "heartbeat-80bpm"
+  },
+  {
+   "clave": "sirena",
+   "id": "746302",
+   "autor": "TitanKaempfer",
+   "titulo": "police-siren"
+  },
+  {
+   "clave": "radio-policia",
+   "id": "435383",
+   "autor": "Iam_calderon",
+   "titulo": "police-radio-chatter"
+  },
+  {
+   "clave": "cristal",
+   "id": "758207",
+   "autor": "LukaCafuka",
+   "titulo": "glass-panel-shattering"
+  },
+  {
+   "clave": "punetazo",
+   "id": "464492",
+   "autor": "elynch0901",
+   "titulo": "Face/Body Being Punched"
+  },
+  {
+   "clave": "estatica-tv",
+   "id": "478760",
+   "autor": "f-r-a-g-i-l-e",
+   "titulo": "Sixties TV Static"
+  }
+ ]
+}

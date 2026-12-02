@@ -1,0 +1,2222 @@
+{
+ "schema": 1,
+ "id": "mr-reputacion-castineira",
+ "title": "MR- La reputación del señor Castiñeira",
+ "version": "1.0.0",
+ "author": "Manuel Romera Chinchilla",
+ "license": "Uso privado",
+ "settings": {
+  "fade": 3.5,
+  "motifs": [
+   {
+    "id": "investigacion",
+    "label": "Investigación",
+    "icon": "magnifying-glass",
+    "music": {
+     "flag": [
+      "mr-reputacion-castineira",
+      "slug",
+      "motivo-investigacion"
+     ]
+    }
+   },
+   {
+    "id": "tension",
+    "label": "Tensión",
+    "icon": "eye",
+    "music": {
+     "flag": [
+      "mr-reputacion-castineira",
+      "slug",
+      "motivo-tension"
+     ]
+    }
+   },
+   {
+    "id": "persecucion",
+    "label": "Persecución",
+    "icon": "person-running",
+    "music": {
+     "flag": [
+      "mr-reputacion-castineira",
+      "slug",
+      "motivo-persecucion"
+     ]
+    }
+   },
+   {
+    "id": "pelea",
+    "label": "Pelea",
+    "icon": "hand-fist",
+    "music": {
+     "flag": [
+      "mr-reputacion-castineira",
+      "slug",
+      "motivo-pelea"
+     ]
+    }
+   },
+   {
+    "id": "mitos",
+    "label": "Los Mitos",
+    "icon": "ghost",
+    "music": {
+     "flag": [
+      "mr-reputacion-castineira",
+      "slug",
+      "motivo-mitos"
+     ]
+    }
+   },
+   {
+    "id": "desposeidos",
+    "label": "Desposeídos",
+    "icon": "syringe",
+    "music": {
+     "flag": [
+      "mr-reputacion-castineira",
+      "slug",
+      "motivo-desposeidos"
+     ]
+    }
+   },
+   {
+    "id": "melancolia",
+    "label": "Melancolía",
+    "icon": "cloud-rain",
+    "music": {
+     "flag": [
+      "mr-reputacion-castineira",
+      "slug",
+      "motivo-melancolia"
+     ]
+    }
+   }
+  ],
+  "effects": [
+   {
+    "label": "Disparo",
+    "icon": "gun",
+    "sound": {
+     "flag": [
+      "mr-reputacion-castineira",
+      "slug",
+      "sfx-disparo"
+     ]
+    }
+   },
+   {
+    "label": "Latido",
+    "icon": "heart-pulse",
+    "sound": {
+     "flag": [
+      "mr-reputacion-castineira",
+      "slug",
+      "sfx-latido"
+     ]
+    }
+   },
+   {
+    "label": "Sirena",
+    "icon": "truck-medical",
+    "sound": {
+     "flag": [
+      "mr-reputacion-castineira",
+      "slug",
+      "sfx-sirena"
+     ]
+    }
+   }
+  ],
+  "markers": {
+   "clocks": [
+    {
+     "id": "rey",
+     "label": "Hasta el 25 de julio",
+     "segments": 10,
+     "public": false,
+     "announce": false,
+     "phrases": [
+      "Miércoles 16: el Rubio sale del calabozo, el Gordo cita a Carrasco y el Niño sube al ring.",
+      "Jueves 17: la clienta llega al despacho de Fuencarral a las diez.",
+      "Viernes 18: comida del 50 aniversario del alzamiento; los albañiles pintan el despacho.",
+      "Sábado 19: vence el plazo del Manco.",
+      "Domingo 20: los desposeídos del portal ya no piden: miran.",
+      "Lunes 21: granadas contra el Ministerio de Defensa; la policía, aún más nerviosa.",
+      "Martes 22: los yonquis caminan en grupos hacia el norte.",
+      "Miércoles 23: los sueños duran ya toda la noche.",
+      "Jueves 24: Madrid está lleno de desposeídos en trance.",
+      "Viernes 25: el Rey de Amarillo cruza el portal."
+     ]
+    },
+    {
+     "id": "manco",
+     "label": "La deuda con el Manco",
+     "segments": 4,
+     "public": true,
+     "announce": true,
+     "phrases": [
+      "Los matones del Manco os recuerdan la deuda: 40.000 duros.",
+      "Alguien ha registrado vuestra casa.",
+      "Los chicos del Manco os siguen a todas partes.",
+      "El Manco viene a cobrar."
+     ]
+    },
+    {
+     "id": "tiesto",
+     "label": "Salirse del tiesto",
+     "segments": 4,
+     "public": false,
+     "announce": false,
+     "phrases": [
+      "El Gordo os pide que no le jodáis la jubilación.",
+      "«Desde arriba piden vuestras cabezas».",
+      "Los hombres de Frutos os acosan; amenazas contra vuestras familias.",
+      "El culto pasa a la acción."
+     ]
+    },
+    {
+     "id": "influjo",
+     "label": "El influjo de Hastur",
+     "segments": 6,
+     "public": false,
+     "announce": false,
+     "phrases": [
+      "Los mendigos del portal se chutan de vez en cuando.",
+      "Manchas violáceas en la piel.",
+      "Se vuelven asociales y agresivos.",
+      "Llagas abiertas; trances cada vez más largos.",
+      "Trance permanente.",
+      "Marchan en grupos hacia El Pardo."
+     ]
+    }
+   ],
+   "milestones": [
+    {
+     "id": "anonimo",
+     "label": "El anónimo: enviado desde Tetuán",
+     "public": true
+    },
+    {
+     "id": "coche",
+     "label": "El coche del chantajista",
+     "public": true
+    },
+    {
+     "id": "dalmiro",
+     "label": "La dirección de Dalmiro",
+     "public": true
+    },
+    {
+     "id": "informe",
+     "label": "El informe del suicidio",
+     "public": true
+    },
+    {
+     "id": "pertenencias",
+     "label": "Las pertenencias de la chica de El Pardo",
+     "public": true
+    },
+    {
+     "id": "guardia-civil",
+     "label": "La Guardia Civil no entró en la casa",
+     "public": true
+    },
+    {
+     "id": "foto-boda",
+     "label": "La foto de la Venta Montero",
+     "public": true
+    },
+    {
+     "id": "celador",
+     "label": "El celador de La Barranca",
+     "public": true
+    },
+    {
+     "id": "signo",
+     "label": "El Signo Amarillo",
+     "public": true
+    },
+    {
+     "id": "afrodita",
+     "label": "Afrodita films",
+     "public": true
+    },
+    {
+     "id": "palacete",
+     "label": "La antigua residencia de los Castiñeira",
+     "public": true
+    }
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e00"
+    ]
+   },
+   "order": 0,
+   "name": "Madrid, julio de 1986",
+   "reading": {
+    "uuid": "JournalEntry.QXOTh5qYPimuT9KX.JournalEntryPage.ytqirIwKZJWik5s1"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "tema-madrid-1986"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Lluvia",
+     "icon": "cloud-rain",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-lluvia"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/00-portada.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e01"
+    ]
+   },
+   "order": 1,
+   "name": "La tormenta",
+   "reading": {
+    "uuid": "JournalEntry.AfRQIN49NQ5E6K5A.JournalEntryPage.HmFVEPRez9JtywCd"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "la-tormenta"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Tormenta",
+     "icon": "cloud-bolt",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-tormenta"
+      ]
+     }
+    },
+    {
+     "label": "Televisor sin señal",
+     "icon": "tv",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-estatica-tv"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/01-la-tormenta.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e02"
+    ]
+   },
+   "order": 2,
+   "name": "Monte de El Pardo",
+   "reading": {
+    "uuid": "JournalEntry.AfRQIN49NQ5E6K5A.JournalEntryPage.HmFVEPRez9JtywCd"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "la-tormenta"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Radio de la policía",
+     "icon": "walkie-talkie",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-radio-policia"
+      ]
+     }
+    },
+    {
+     "label": "Sirena",
+     "icon": "truck-medical",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-sirena"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/02-el-pardo-claro.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e03"
+    ]
+   },
+   "order": 3,
+   "name": "Calabozos del distrito Centro",
+   "reading": {
+    "uuid": "JournalEntry.AfRQIN49NQ5E6K5A.JournalEntryPage.efrLyEasltAqRwRh"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "calabozos"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Puñetazo",
+     "icon": "hand-fist",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-punetazo"
+      ]
+     }
+    },
+    {
+     "label": "Llaman a la puerta",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-golpes-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.W3H2XbqmiYruridM"
+     },
+     "label": "Gregorio Silvestre"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.e8d0O0rItJcHSyaZ"
+     },
+     "label": "Alberto Temprado"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/03-calabozos.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e04"
+    ]
+   },
+   "order": 4,
+   "name": "El New Eden",
+   "reading": {
+    "uuid": "JournalEntry.AfRQIN49NQ5E6K5A.JournalEntryPage.B9lGacBTWn6WFvKB"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "barra-de-bar"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Gente en el bar",
+     "icon": "users",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-gentio-bar"
+      ]
+     }
+    },
+    {
+     "label": "Teléfono",
+     "icon": "phone",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-telefono"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.W3H2XbqmiYruridM"
+     },
+     "label": "Gregorio Silvestre"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.MKeXC9ZPnL7RTyh4"
+     },
+     "label": "Jesús Carrasco"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.e8d0O0rItJcHSyaZ"
+     },
+     "label": "Alberto Temprado"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/04-new-eden.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e05"
+    ]
+   },
+   "order": 5,
+   "name": "El almacén de La Ventilla",
+   "reading": {
+    "uuid": "JournalEntry.AfRQIN49NQ5E6K5A.JournalEntryPage.SbfAB2Xwjkmf1P2P"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "el-ring"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Público del combate",
+     "icon": "people-group",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-gentio-combate"
+      ]
+     }
+    },
+    {
+     "label": "Campana del ring",
+     "icon": "bell-concierge",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-campana-ring"
+      ]
+     }
+    },
+    {
+     "label": "Puñetazo",
+     "icon": "hand-fist",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-punetazo"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.wHgDgeB1aIZsV9Dy"
+     },
+     "label": "Roberto"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.MlL6J2QBCgoVAQ46"
+     },
+     "label": "Osvaldo Jiménez Pavía"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.ONlpVjTvQMRgCgir"
+     },
+     "label": "Chico del Manco"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/05-almacen-ventilla.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e06"
+    ]
+   },
+   "order": 6,
+   "name": "Ejecutivas Fuencarral",
+   "reading": {
+    "uuid": "JournalEntry.1lm9UcygP1yizIvG.JournalEntryPage.xErg89gQBRv9gCLH"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "el-despacho"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Teléfono",
+     "icon": "phone",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-telefono"
+      ]
+     }
+    },
+    {
+     "label": "Contestador",
+     "icon": "voicemail",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-contestador"
+      ]
+     }
+    },
+    {
+     "label": "Máquina de escribir",
+     "icon": "keyboard",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-maquina-escribir"
+      ]
+     }
+    },
+    {
+     "label": "Llaman a la puerta",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-golpes-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.gLObWI0Msl8Pb3T3"
+     },
+     "label": "Clara Castiñeira"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.W3H2XbqmiYruridM"
+     },
+     "label": "Gregorio Silvestre"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.cgEX7U3DcdV2Ydtw"
+     },
+     "label": "Ayuda 1 · El anónimo"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/06-despacho-fuencarral.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e07"
+    ]
+   },
+   "order": 7,
+   "name": "La hemeroteca",
+   "reading": {
+    "uuid": "JournalEntry.1lm9UcygP1yizIvG.JournalEntryPage.xErg89gQBRv9gCLH"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "hemeroteca"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Máquina de escribir",
+     "icon": "keyboard",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-maquina-escribir"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/07-hemeroteca.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e08"
+    ]
+   },
+   "order": 8,
+   "name": "Oficinas de Galerías Milán",
+   "reading": {
+    "uuid": "JournalEntry.1lm9UcygP1yizIvG.JournalEntryPage.NZwsLjVY1nLrZX2e"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "galerias-milan"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Teléfono",
+     "icon": "phone",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-telefono"
+      ]
+     }
+    },
+    {
+     "label": "Máquina de escribir",
+     "icon": "keyboard",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-maquina-escribir"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.kdUgyaGH9aEb4Gb2"
+     },
+     "label": "Ernesto Almendral de Castro"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/08-galerias-milan.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e09"
+    ]
+   },
+   "order": 9,
+   "name": "El despacho de Rubén Castiñeira",
+   "reading": {
+    "uuid": "JournalEntry.1lm9UcygP1yizIvG.JournalEntryPage.NZwsLjVY1nLrZX2e"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "galerias-milan"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Teléfono",
+     "icon": "phone",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-telefono"
+      ]
+     }
+    },
+    {
+     "label": "Contestador",
+     "icon": "voicemail",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-contestador"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.YH6dDquOZZ0fjI7v"
+     },
+     "label": "Ayuda 2 · Tarjeta de visita del Reparador"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/09-despacho-ruben.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e10"
+    ]
+   },
+   "order": 10,
+   "name": "Joyería Grassy",
+   "reading": {
+    "uuid": "JournalEntry.1lm9UcygP1yizIvG.JournalEntryPage.NZwsLjVY1nLrZX2e"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "motivo-investigacion"
+    ]
+   },
+   "motifs": null,
+   "cues": [],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.4IxOqI16XYnQrAIs"
+     },
+     "label": "Benito Gámez Navarro"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/10-joyeria-grassy.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e11"
+    ]
+   },
+   "order": 11,
+   "name": "Los recreativos El Jienense",
+   "reading": {
+    "uuid": "JournalEntry.1lm9UcygP1yizIvG.JournalEntryPage.CUx6Ku9v79z1R9eg"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "recreativos"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Tragaperras",
+     "icon": "coins",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-tragaperras"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.04hM4GIEgKwa4Zwe"
+     },
+     "label": "Adela Ocaña Cortés"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/11-recreativos.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e12"
+    ]
+   },
+   "order": 12,
+   "name": "La casa del celador",
+   "reading": {
+    "uuid": "JournalEntry.1lm9UcygP1yizIvG.JournalEntryPage.CUx6Ku9v79z1R9eg"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "casa-del-celador"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Estática del televisor",
+     "icon": "tv",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-estatica"
+      ]
+     }
+    },
+    {
+     "label": "Vídeo VHS",
+     "icon": "video",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-vhs"
+      ]
+     }
+    },
+    {
+     "label": "Polaroid",
+     "icon": "camera",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-polaroid"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.nyv6FNEUJeWHsGvJ"
+     },
+     "label": "Dalmiro Lagares Garrido"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.Xq64wIcZYHR8ubNB"
+     },
+     "label": "Ayuda 3 · Anónimo sin terminar"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.0AcBC3qdUo59pbba"
+     },
+     "label": "Ayuda 4 · Grabación"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/12-casa-celador.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e13"
+    ]
+   },
+   "order": 13,
+   "name": "El chalet de Los Molinos",
+   "reading": {
+    "uuid": "JournalEntry.qI2Zpf4wzFah050k.JournalEntryPage.RMYgpDW69LSkGL5v"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "la-sierra"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Llaman a la puerta",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-golpes-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.7lwsI5M839wi95pW"
+     },
+     "label": "Ayuda 5 · Informe del suicidio"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/13-chalet-los-molinos.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e14"
+    ]
+   },
+   "order": 14,
+   "name": "La buhardilla",
+   "reading": {
+    "uuid": "JournalEntry.qI2Zpf4wzFah050k.JournalEntryPage.RMYgpDW69LSkGL5v"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "la-sierra"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Latido",
+     "icon": "heart-pulse",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-latido"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.h5x0vhhbxjs9uimK"
+     },
+     "label": "Ayuda 6 · Caja de cerillas"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.ciR8GIraUPXRyG7l"
+     },
+     "label": "Ayuda 7 · DNI de Sara Campoamor"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.va9oJtXD38M4UrEi"
+     },
+     "label": "Ayuda 8 · Colgante"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/14-buhardilla.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e15"
+    ]
+   },
+   "order": 15,
+   "name": "El Pink Diamond",
+   "reading": {
+    "uuid": "JournalEntry.qI2Zpf4wzFah050k.JournalEntryPage.sO2RVVDA9rHsCvZR"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "pink-diamond"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Neón",
+     "icon": "lightbulb",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-neon"
+      ]
+     }
+    },
+    {
+     "label": "Gente en el bar",
+     "icon": "users",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-gentio-bar"
+      ]
+     }
+    },
+    {
+     "label": "Amartillar",
+     "icon": "hand-point-right",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-amartillar"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.MlL6J2QBCgoVAQ46"
+     },
+     "label": "Osvaldo Jiménez Pavía"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.ONlpVjTvQMRgCgir"
+     },
+     "label": "Chico del Manco"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/15-pink-diamond.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e16"
+    ]
+   },
+   "order": 16,
+   "name": "Cuartel de la Guardia Civil de Los Molinos",
+   "reading": {
+    "uuid": "JournalEntry.qI2Zpf4wzFah050k.JournalEntryPage.1xseQ6Wi7iOhjhfg"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "la-sierra"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Máquina de escribir",
+     "icon": "keyboard",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-maquina-escribir"
+      ]
+     }
+    },
+    {
+     "label": "Teléfono",
+     "icon": "phone",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-telefono"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.7lwsI5M839wi95pW"
+     },
+     "label": "Ayuda 5 · Informe del suicidio"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/16-cuartel-los-molinos.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e17"
+    ]
+   },
+   "order": 17,
+   "name": "La iglesia de Los Molinos",
+   "reading": {
+    "uuid": "JournalEntry.qI2Zpf4wzFah050k.JournalEntryPage.1xseQ6Wi7iOhjhfg"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "iglesia"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Campanas",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-campanas"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/17-iglesia-los-molinos.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e18"
+    ]
+   },
+   "order": 18,
+   "name": "Venta Montero",
+   "reading": {
+    "uuid": "JournalEntry.qI2Zpf4wzFah050k.JournalEntryPage.1xseQ6Wi7iOhjhfg"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "venta-montero"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Gente en el bar",
+     "icon": "users",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-gentio-bar"
+      ]
+     }
+    },
+    {
+     "label": "Coche",
+     "icon": "car",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-coche"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.TkJ0JcVElRGfmdeX"
+     },
+     "label": "Gervasio Montero López"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/18-venta-montero.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e19"
+    ]
+   },
+   "order": 19,
+   "name": "Sanatorio La Barranca",
+   "reading": {
+    "uuid": "JournalEntry.qI2Zpf4wzFah050k.JournalEntryPage.W4mxWrwm0uwmjr2X"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "sanatorio"
+    ]
+   },
+   "motifs": null,
+   "cues": [],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.AaINhQ2r9efoJvOH"
+     },
+     "label": "Doctora Jacinta Navalón Prieto"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.dG71T4ZpPbw0zjbz"
+     },
+     "label": "Jorge Portugués"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.CQnObGkHgQ9B8SSG"
+     },
+     "label": "Ayuda 9 · Ficha médica de Rubén Cabañas"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/19-sanatorio.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e20"
+    ]
+   },
+   "order": 20,
+   "name": "El archivo del sanatorio",
+   "reading": {
+    "uuid": "JournalEntry.qI2Zpf4wzFah050k.JournalEntryPage.W4mxWrwm0uwmjr2X"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "sanatorio"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Fluorescente",
+     "icon": "lightbulb",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-fluorescente"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.CQnObGkHgQ9B8SSG"
+     },
+     "label": "Ayuda 9 · Ficha médica de Rubén Cabañas"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/20-archivo-sanatorio.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e21"
+    ]
+   },
+   "order": 21,
+   "name": "El Penta",
+   "reading": {
+    "uuid": "JournalEntry.qI2Zpf4wzFah050k.JournalEntryPage.ZrB05t8N61FaW2ib"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "el-penta"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Gente en el bar",
+     "icon": "users",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-gentio-bar"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.uhJ62mQDKD3j3wvD"
+     },
+     "label": "Sara Campoamor Martínez"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.h5x0vhhbxjs9uimK"
+     },
+     "label": "Ayuda 6 · Caja de cerillas"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/21-el-penta.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e22"
+    ]
+   },
+   "order": 22,
+   "name": "Instituto Anatómico Forense",
+   "reading": {
+    "uuid": "JournalEntry.qI2Zpf4wzFah050k.JournalEntryPage.ZrB05t8N61FaW2ib"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "anatomico-forense"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Fluorescente",
+     "icon": "lightbulb",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-fluorescente"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.7lwsI5M839wi95pW"
+     },
+     "label": "Ayuda 5 · Informe del suicidio"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.ciR8GIraUPXRyG7l"
+     },
+     "label": "Ayuda 7 · DNI de Sara Campoamor"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/22-anatomico-forense.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e23"
+    ]
+   },
+   "order": 23,
+   "name": "El cementerio de la Almudena",
+   "reading": {
+    "uuid": "JournalEntry.qI2Zpf4wzFah050k.JournalEntryPage.ZrB05t8N61FaW2ib"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "almudena"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Campanas",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-campanas"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/23-almudena.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e24"
+    ]
+   },
+   "order": 24,
+   "name": "Afrodita films",
+   "reading": {
+    "uuid": "JournalEntry.rUH3gd9XAGL9gf4G.JournalEntryPage.lTN58trsCQA5K44C"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "afrodita-films"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Vídeo VHS",
+     "icon": "video",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-vhs"
+      ]
+     }
+    },
+    {
+     "label": "Teléfono",
+     "icon": "phone",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-telefono"
+      ]
+     }
+    },
+    {
+     "label": "Estática del televisor",
+     "icon": "tv",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-estatica"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.7CAOYB2Nn9SdvwZM"
+     },
+     "label": "Ayuda 10 · Afrodita films en las páginas amarillas"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.BZG44PElRJxSVPPk"
+     },
+     "label": "Ayuda 11 · Agenda de Michele"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/24-afrodita-films.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e25"
+    ]
+   },
+   "order": 25,
+   "name": "Residencia Castiñeira",
+   "reading": {
+    "uuid": "JournalEntry.rUH3gd9XAGL9gf4G.JournalEntryPage.tTpn4QVqQBFISxFq"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "residencia-castineira"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Teléfono",
+     "icon": "phone",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-telefono"
+      ]
+     }
+    },
+    {
+     "label": "Contestador",
+     "icon": "voicemail",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-contestador"
+      ]
+     }
+    },
+    {
+     "label": "Llaman a la puerta",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-golpes-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.gLObWI0Msl8Pb3T3"
+     },
+     "label": "Clara Castiñeira"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.IlbWMMPiIuEyws0q"
+     },
+     "label": "Mikel Goikotxea"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.dV0EGIYAAJ0bg6hL"
+     },
+     "label": "María Ulloa García"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.JSxPArOCXvcRnf3Q"
+     },
+     "label": "Ayuda 12 · El Rey de Amarillo"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/25-residencia-castineira.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e26"
+    ]
+   },
+   "order": 26,
+   "name": "El palacete en ruinas",
+   "reading": {
+    "uuid": "JournalEntry.rUH3gd9XAGL9gf4G.JournalEntryPage.5nbaegCsvvbk3eUR"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "el-palacete"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Latido",
+     "icon": "heart-pulse",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-latido"
+      ]
+     }
+    },
+    {
+     "label": "Organillo",
+     "icon": "music",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-organillo"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.gmf49kBZ2S2olHKZ"
+     },
+     "label": "Desposeído"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.MGmBNoCZesbLydiM"
+     },
+     "label": "Servidor del Rey de Amarillo"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/26-palacete-ruinas.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e27"
+    ]
+   },
+   "order": 27,
+   "name": "Carcosa: la sala del trono",
+   "reading": {
+    "uuid": "JournalEntry.rUH3gd9XAGL9gf4G.JournalEntryPage.5nbaegCsvvbk3eUR"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "carcosa"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Latido",
+     "icon": "heart-pulse",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-latido"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.eC4XtcfwXBj8KW08"
+     },
+     "label": "Rubén Castiñeira"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.RNxJtFSA35K0kAXS"
+     },
+     "label": "Tentáculos de Hastur"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.MGmBNoCZesbLydiM"
+     },
+     "label": "Servidor del Rey de Amarillo"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/27-carcosa-trono.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e28"
+    ]
+   },
+   "order": 28,
+   "name": "El sueño: el templo de mármol",
+   "reading": {
+    "uuid": "JournalEntry.e0VWrl0hdnBJnmLv.JournalEntryPage.SPFMA3mALa1DstxT"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "el-sueno"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Organillo",
+     "icon": "music",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-organillo"
+      ]
+     }
+    },
+    {
+     "label": "Campanas",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-campanas"
+      ]
+     }
+    },
+    {
+     "label": "Cristales rotos",
+     "icon": "wine-glass",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-cristal"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.W3H2XbqmiYruridM"
+     },
+     "label": "Gregorio Silvestre"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/28-sueno-templo.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e29"
+    ]
+   },
+   "order": 29,
+   "name": "Un callejón de Malasaña",
+   "reading": {
+    "uuid": "JournalEntry.e0VWrl0hdnBJnmLv.JournalEntryPage.SPFMA3mALa1DstxT"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "calles-de-madrid"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Sirena",
+     "icon": "truck-medical",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-sirena"
+      ]
+     }
+    },
+    {
+     "label": "Cristales rotos",
+     "icon": "wine-glass",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-cristal"
+      ]
+     }
+    },
+    {
+     "label": "Disparo",
+     "icon": "gun",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-disparo"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.gmf49kBZ2S2olHKZ"
+     },
+     "label": "Desposeído"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.ONlpVjTvQMRgCgir"
+     },
+     "label": "Chico del Manco"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/29-callejon-malasana.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "e30"
+    ]
+   },
+   "order": 30,
+   "name": "Epílogo",
+   "reading": {
+    "uuid": "JournalEntry.rUH3gd9XAGL9gf4G.JournalEntryPage.u9F1DdktoSWfocLC"
+   },
+   "music": {
+    "flag": [
+     "mr-reputacion-castineira",
+     "slug",
+     "epilogo"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Lluvia",
+     "icon": "cloud-rain",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "amb-lluvia"
+      ]
+     }
+    },
+    {
+     "label": "Sirena",
+     "icon": "truck-medical",
+     "sound": {
+      "flag": [
+       "mr-reputacion-castineira",
+       "slug",
+       "sfx-sirena"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.fKtQoKtVW1eZ67kr"
+     },
+     "label": "Ayuda 13 · Noticia en el periódico (héroes)"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.mX7924AaFCFp2wL0.JournalEntryPage.dXonFrk6IkHFFiws"
+     },
+     "label": "Ayuda 14 · Noticia en el periódico (villanos)"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/00-portada.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  }
+ ]
+}
