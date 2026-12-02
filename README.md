@@ -17,7 +17,7 @@ Madrid, julio de 1986. Una familia adinerada contrata, de forma extraoficial, a 
 amenazas que pueden acabar con su reputación. Este módulo prepara para Foundry VTT la aventura de **Juan Vera «Sr. Perro»** (Shadowlands
 Ediciones) para **La llamada de Cthulhu 7.ª edición**, completamente integrada con el sistema **CoC7** y con **MR- Dirección**.
 
-> **Uso privado.** El texto del libro va dentro de los diarios: el módulo es para quien tiene el libro y no se publica.
+> **Uso privado.** Esta adaptación está destinada a quienes disponen del libro original.
 
 ## Qué trae
 
@@ -55,13 +55,19 @@ La barra de dirección viene configurada escena a escena: música, efectos propi
 capítulo que toca leer. Motivos con fundido cruzado (investigación, tensión, persecución, pelea, los Mitos, desposeídos, melancolía), relojes
 (**Hasta el 25 de julio**, **La deuda con el Manco**, **Salirse del tiesto**, **El influjo de Hastur**) e hitos con las pistas principales.
 
-## Instalación
+## Instalación en Foundry VTT v13
 
-1. Sistema **Call of Cthulhu 7th Edition** (8.x) y, recomendado, **MR- Dirección**.
-2. Descarga `mr-reputacion-castineira.zip` de la [última release](https://github.com/ManuRomera/mr-reputacion-castineira/releases/latest)
-   y descomprímelo en `Data/modules/mr-reputacion-castineira` (el repositorio es privado: la URL del manifiesto solo funciona con sesión
-   en GitHub, así que Foundry no puede instalarlo por URL). Actívalo en el mundo.
-3. En un mundo vacío la aventura se importa sola; si no, el módulo pregunta. Empieza por el diario **00 · Cómo usar este módulo**.
+1. En la pantalla de configuración de Foundry, abre **Módulos complementarios → Instalar módulo**.
+2. Pega esta dirección en **URL del manifiesto** y pulsa **Instalar**.
+
+   ```text
+   https://github.com/ManuRomera/mr-reputacion-castineira/releases/latest/download/module.json
+   ```
+
+3. Crea o abre un mundo con **Call of Cthulhu 7th Edition (CoC7 8.x)** y activa el módulo. **MR- Dirección** es recomendado.
+4. En un mundo vacío, la aventura se importa automáticamente. Si el mundo ya tiene contenido, el módulo pide confirmación. Empieza por el diario **00 · Cómo usar este módulo**.
+
+[Descarga manual en ZIP](https://github.com/ManuRomera/mr-reputacion-castineira/releases/latest).
 
 ## Reconstruir
 

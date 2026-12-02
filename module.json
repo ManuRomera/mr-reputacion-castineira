@@ -1,8 +1,8 @@
 {
   "id": "mr-reputacion-castineira",
   "title": "MR- La reputación del señor Castiñeira",
-  "version": "1.0.0",
-  "description": "La reputación del señor Castiñeira (Shadowlands) lista para dirigir en La llamada de Cthulhu 7.ª edición: Madrid, julio de 1986. El libro entero en diarios con cada tirada enlazada al sistema CoC7, investigadores pregenerados (con la Chiqui y la Mechas), Dramatis Personae, 14 ayudas de juego, tomos de los Mitos, 31 escenas ilustradas, banda sonora de época (Chris Zabriskie, CC BY 4.0) y la barra de MR- Dirección configurada escena a escena. Uso privado: necesitas el libro.",
+  "version": "1.0.1",
+  "description": "Madrid, julio de 1986. Una familia contrata a un grupo de expolicías para investigar unas amenazas que podrían arruinar su reputación. Adaptación para Foundry VTT v13 de la aventura de Juan Vera «Sr. Perro» (Shadowlands Ediciones) para La llamada de Cthulhu 7.ª edición (CoC7). Incluye diarios con tiradas enlazadas, investigadores pregenerados, 31 escenas ilustradas, 14 ayudas de juego y banda sonora. Compatible con MR- Dirección. Para uso privado con el libro original.",
   "authors": [
     {
       "name": "Manuel Romera Chinchilla",
@@ -61,7 +61,7 @@
   ],
   "url": "https://github.com/ManuRomera/mr-reputacion-castineira",
   "manifest": "https://github.com/ManuRomera/mr-reputacion-castineira/releases/latest/download/module.json",
-  "download": "https://github.com/ManuRomera/mr-reputacion-castineira/releases/download/v1.0.0/mr-reputacion-castineira.zip",
+  "download": "https://github.com/ManuRomera/mr-reputacion-castineira/releases/download/v1.0.1/mr-reputacion-castineira.zip",
   "readme": "https://github.com/ManuRomera/mr-reputacion-castineira#readme",
   "changelog": "https://github.com/ManuRomera/mr-reputacion-castineira/blob/main/CHANGELOG.md",
   "license": "https://github.com/ManuRomera/mr-reputacion-castineira/blob/main/NOTICE.md",

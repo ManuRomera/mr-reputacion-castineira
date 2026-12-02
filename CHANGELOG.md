@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.0.1 — 2 de diciembre de 2026
+
+- Descripción actualizada en el gestor de módulos de Foundry VTT.
+- Instalación desde la URL del manifiesto documentada en el README.
+
 ## 1.0.0 — 2 de diciembre de 2026
 
 Primera versión.
