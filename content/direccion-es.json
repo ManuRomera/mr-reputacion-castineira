@@ -2,7 +2,7 @@
  "schema": 1,
  "id": "mr-reputacion-castineira",
  "title": "MR- La reputación del señor Castiñeira",
- "version": "1.0.0",
+ "version": "1.1.0",
  "author": "Manuel Romera Chinchilla",
  "license": "Uso privado",
  "settings": {
@@ -291,8 +291,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/00-portada.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.52,
+    "k": 1.25,
+    "fine": 1,
+    "anchors": [
+     [
+      0.2,
+      0.93
+     ],
+     [
+      0.3,
+      0.86
+     ],
+     [
+      0.12,
+      0.97
+     ]
+    ]
    }
   },
   {
@@ -346,8 +363,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/01-la-tormenta.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.45,
+    "k": 1.25,
+    "fine": 1,
+    "anchors": [
+     [
+      0.55,
+      0.76
+     ],
+     [
+      0.66,
+      0.76
+     ],
+     [
+      0.92,
+      0.97
+     ]
+    ]
    }
   },
   {
@@ -401,8 +435,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/02-el-pardo-claro.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.42,
+    "k": 1.1,
+    "fine": 1,
+    "anchors": [
+     [
+      0.5,
+      0.72
+     ],
+     [
+      0.62,
+      0.82
+     ],
+     [
+      0.35,
+      0.9
+     ]
+    ]
    }
   },
   {
@@ -469,8 +520,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/03-calabozos.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.48,
+    "k": 1.18,
+    "fine": 1,
+    "anchors": [
+     [
+      0.55,
+      0.86
+     ],
+     [
+      0.72,
+      0.9
+     ],
+     [
+      0.4,
+      0.92
+     ]
+    ]
    }
   },
   {
@@ -543,8 +611,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/04-new-eden.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.34,
+    "k": 1.22,
+    "fine": 1,
+    "anchors": [
+     [
+      0.6,
+      0.72
+     ],
+     [
+      0.72,
+      0.74
+     ],
+     [
+      0.62,
+      0.86
+     ]
+    ]
    }
   },
   {
@@ -628,8 +713,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/05-almacen-ventilla.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.45,
+    "k": 1.2,
+    "fine": 1,
+    "anchors": [
+     [
+      0.3,
+      0.85
+     ],
+     [
+      0.62,
+      0.8
+     ],
+     [
+      0.85,
+      0.85
+     ]
+    ]
    }
   },
   {
@@ -725,8 +827,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/06-despacho-fuencarral.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.52,
+    "k": 1.6,
+    "fine": 1,
+    "anchors": [
+     [
+      0.62,
+      0.86
+     ],
+     [
+      0.75,
+      0.88
+     ],
+     [
+      0.72,
+      0.95
+     ]
+    ]
    }
   },
   {
@@ -769,8 +888,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/07-hemeroteca.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.45,
+    "k": 1.45,
+    "fine": 1,
+    "anchors": [
+     [
+      0.8,
+      0.8
+     ],
+     [
+      0.88,
+      0.86
+     ],
+     [
+      0.7,
+      0.76
+     ]
+    ]
    }
   },
   {
@@ -831,8 +967,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/08-galerias-milan.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.45,
+    "k": 1.5,
+    "fine": 1,
+    "anchors": [
+     [
+      0.9,
+      0.88
+     ],
+     [
+      0.62,
+      0.64
+     ],
+     [
+      0.3,
+      0.64
+     ]
+    ]
    }
   },
   {
@@ -893,8 +1046,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/09-despacho-ruben.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.5,
+    "k": 2.0,
+    "fine": 1,
+    "anchors": [
+     [
+      0.65,
+      0.8
+     ],
+     [
+      0.35,
+      0.8
+     ],
+     [
+      0.85,
+      0.82
+     ]
+    ]
    }
   },
   {
@@ -932,8 +1102,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/10-joyeria-grassy.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.44,
+    "k": 1.35,
+    "fine": 1,
+    "anchors": [
+     [
+      0.55,
+      0.7
+     ],
+     [
+      0.62,
+      0.8
+     ],
+     [
+      0.5,
+      0.9
+     ]
+    ]
    }
   },
   {
@@ -983,8 +1170,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/11-recreativos.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.45,
+    "k": 1.35,
+    "fine": 1,
+    "anchors": [
+     [
+      0.45,
+      0.72
+     ],
+     [
+      0.38,
+      0.8
+     ],
+     [
+      0.52,
+      0.9
+     ]
+    ]
    }
   },
   {
@@ -1069,8 +1273,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/12-casa-celador.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.13,
+    "k": 1.17,
+    "fine": 1,
+    "anchors": [
+     [
+      0.7,
+      0.53
+     ],
+     [
+      0.55,
+      0.52
+     ],
+     [
+      0.9,
+      0.6
+     ]
+    ]
    }
   },
   {
@@ -1120,8 +1341,49 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/13-chalet-los-molinos.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.53,
+    "k": 1.0,
+    "fine": 1,
+    "anchors": [
+     [
+      0.7,
+      0.69
+     ],
+     [
+      0.6,
+      0.88
+     ],
+     [
+      0.5,
+      0.92
+     ]
+    ],
+    "planes": [
+     {
+      "quad": [
+       [
+        0.6,
+        0.665
+       ],
+       [
+        0.86,
+        0.665
+       ],
+       [
+        0.86,
+        0.72
+       ],
+       [
+        0.6,
+        0.72
+       ]
+      ],
+      "widthM": 4.0,
+      "k": 1.8
+     }
+    ]
    }
   },
   {
@@ -1183,8 +1445,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/14-buhardilla.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.09,
+    "k": 0.85,
+    "fine": 1,
+    "anchors": [
+     [
+      0.45,
+      0.55
+     ],
+     [
+      0.6,
+      0.65
+     ],
+     [
+      0.35,
+      0.72
+     ]
+    ]
    }
   },
   {
@@ -1262,8 +1541,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/15-pink-diamond.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.42,
+    "k": 1.33,
+    "fine": 1,
+    "anchors": [
+     [
+      0.6,
+      0.75
+     ],
+     [
+      0.5,
+      0.8
+     ],
+     [
+      0.7,
+      0.82
+     ]
+    ]
    }
   },
   {
@@ -1324,8 +1620,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/16-cuartel-los-molinos.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.45,
+    "k": 1.5,
+    "fine": 1,
+    "anchors": [
+     [
+      0.8,
+      0.86
+     ],
+     [
+      0.95,
+      0.92
+     ],
+     [
+      0.88,
+      0.99
+     ]
+    ]
    }
   },
   {
@@ -1368,8 +1681,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/17-iglesia-los-molinos.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.48,
+    "k": 1.45,
+    "fine": 1,
+    "anchors": [
+     [
+      0.55,
+      0.68
+     ],
+     [
+      0.44,
+      0.78
+     ],
+     [
+      0.5,
+      0.9
+     ]
+    ]
    }
   },
   {
@@ -1430,8 +1760,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/18-venta-montero.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.5,
+    "k": 1.7,
+    "fine": 1,
+    "anchors": [
+     [
+      0.35,
+      0.8
+     ],
+     [
+      0.45,
+      0.75
+     ],
+     [
+      0.28,
+      0.88
+     ]
+    ]
    }
   },
   {
@@ -1482,8 +1829,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/19-sanatorio.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.43,
+    "k": 1.6,
+    "fine": 1,
+    "anchors": [
+     [
+      0.62,
+      0.6
+     ],
+     [
+      0.55,
+      0.7
+     ],
+     [
+      0.72,
+      0.75
+     ]
+    ]
    }
   },
   {
@@ -1533,8 +1897,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/20-archivo-sanatorio.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.45,
+    "k": 1.5,
+    "fine": 1,
+    "anchors": [
+     [
+      0.5,
+      0.82
+     ],
+     [
+      0.45,
+      0.9
+     ],
+     [
+      0.62,
+      0.85
+     ]
+    ]
    }
   },
   {
@@ -1591,8 +1972,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/21-el-penta.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.45,
+    "k": 1.2,
+    "fine": 1,
+    "anchors": [
+     [
+      0.6,
+      0.75
+     ],
+     [
+      0.7,
+      0.8
+     ],
+     [
+      0.5,
+      0.85
+     ]
+    ]
    }
   },
   {
@@ -1648,8 +2046,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/22-anatomico-forense.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.42,
+    "k": 1.6,
+    "fine": 1,
+    "anchors": [
+     [
+      0.75,
+      0.8
+     ],
+     [
+      0.62,
+      0.88
+     ],
+     [
+      0.88,
+      0.85
+     ]
+    ]
    }
   },
   {
@@ -1692,8 +2107,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/23-almudena.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.58,
+    "k": 1.9,
+    "fine": 1,
+    "anchors": [
+     [
+      0.42,
+      0.72
+     ],
+     [
+      0.38,
+      0.82
+     ],
+     [
+      0.48,
+      0.92
+     ]
+    ]
    }
   },
   {
@@ -1771,8 +2203,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/24-afrodita-films.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.42,
+    "k": 1.35,
+    "fine": 1,
+    "anchors": [
+     [
+      0.55,
+      0.7
+     ],
+     [
+      0.62,
+      0.8
+     ],
+     [
+      0.48,
+      0.9
+     ]
+    ]
    }
   },
   {
@@ -1863,8 +2312,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/25-residencia-castineira.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.38,
+    "k": 1.4,
+    "fine": 1,
+    "anchors": [
+     [
+      0.55,
+      0.75
+     ],
+     [
+      0.68,
+      0.78
+     ],
+     [
+      0.42,
+      0.78
+     ]
+    ]
    }
   },
   {
@@ -1931,8 +2397,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/26-palacete-ruinas.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.5,
+    "k": 0.9,
+    "fine": 1,
+    "anchors": [
+     [
+      0.5,
+      0.75
+     ],
+     [
+      0.6,
+      0.82
+     ],
+     [
+      0.4,
+      0.88
+     ]
+    ]
    }
   },
   {
@@ -1994,8 +2477,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/27-carcosa-trono.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.39,
+    "k": 1.3,
+    "fine": 1,
+    "anchors": [
+     [
+      0.5,
+      0.57
+     ],
+     [
+      0.32,
+      0.8
+     ],
+     [
+      0.7,
+      0.8
+     ]
+    ]
    }
   },
   {
@@ -2067,8 +2567,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/28-sueno-templo.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.5,
+    "k": 0.95,
+    "fine": 1,
+    "anchors": [
+     [
+      0.5,
+      0.84
+     ],
+     [
+      0.3,
+      0.88
+     ],
+     [
+      0.65,
+      0.9
+     ]
+    ]
    }
   },
   {
@@ -2146,8 +2663,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/29-callejon-malasana.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.52,
+    "k": 1.65,
+    "fine": 1,
+    "anchors": [
+     [
+      0.55,
+      0.75
+     ],
+     [
+      0.62,
+      0.82
+     ],
+     [
+      0.5,
+      0.9
+     ]
+    ]
    }
   },
   {
@@ -2214,8 +2748,25 @@
    "notes": "",
    "thumb": "modules/mr-reputacion-castineira/assets/escenas/thumbs/00-portada.webp",
    "stage": {
+    "method": "manual",
     "mode": "horizon",
-    "eye": 0.42
+    "eye": 0.52,
+    "k": 1.25,
+    "fine": 1,
+    "anchors": [
+     [
+      0.2,
+      0.93
+     ],
+     [
+      0.3,
+      0.86
+     ],
+     [
+      0.12,
+      0.97
+     ]
+    ]
    }
   }
  ]

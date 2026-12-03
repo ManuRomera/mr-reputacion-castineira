@@ -13,6 +13,7 @@ sys.path.insert(0, str(R / "tools")); sys.path.insert(0, "/Volumes/Datos_Dock/Fo
 import marca  # noqa: E402
 from datos import ACTORES, BASE, hab_info, TOMOS, OBJETOS, ITEM_ICONO  # noqa: E402
 from ayudas import AYUDAS  # noqa: E402
+import perspectiva  # noqa: E402
 
 MOD = "mr-reputacion-castineira"
 TITULO = "MR- La reputación del señor Castiñeira"
@@ -518,7 +519,7 @@ def direccion():
             "music": ref(mus), "motifs": None, "cues": [cue(c) for c in cues], "ambient": None,
             "figures": [{"ref": {"uuid": f"Actor.{ACTOR_ID[f]}"}, "label": re.sub(r"^Comisari[oa] ", "", nombres[f]).split(" «")[0].split(" (")[0]} for f in figs],
             "handouts": [{"ref": {"uuid": PAGINAS[f"ayuda:{n}"]}, "label": f"Ayuda {n} · {AYUDAS[n][0]}"} for n in ays],
-            "notes": "", "thumb": A(f"escenas/thumbs/{img}.webp"), "stage": {"mode": "horizon", "eye": 0.42}})
+            "notes": "", "thumb": A(f"escenas/thumbs/{img}.webp"), "stage": perspectiva.stage(img)})
     json.dump(pack, open(R / "content" / "direccion-es.json", "w"), ensure_ascii=False, indent=1)
     return pack
 

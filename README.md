@@ -4,7 +4,9 @@
 
 <p align="center">
   <a href="https://github.com/ManuRomera"><img alt="Manu Romera · Digital RPG Design" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/mr-firma.svg" height="28"></a>
+  <a href="https://github.com/ManuRomera/mr-reputacion-castineira/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/ManuRomera/mr-reputacion-castineira?style=for-the-badge&color=B8860B&label=release"></a>
   <img alt="Foundry VTT v13" src="https://img.shields.io/badge/Foundry%20VTT-v13-F5C518?style=for-the-badge">
+  <a href="https://github.com/ManuRomera/mr-reputacion-castineira/releases"><img alt="Descargas" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/descargas/mr-reputacion-castineira.svg"></a>
   <img alt="CoC7 8.16" src="https://img.shields.io/badge/CoC7-8.16-2E5D3A?style=for-the-badge">
   <img alt="MR- Dirección" src="https://img.shields.io/badge/MR--%20Direcci%C3%B3n-integrado-B8860B?style=for-the-badge">
   <img alt="Castellano" src="https://img.shields.io/badge/idioma-ES-C8102E?style=for-the-badge">
@@ -52,7 +54,9 @@ Ediciones) para **La llamada de Cthulhu 7.ª edición**, completamente integrada
 ## Con MR- Dirección
 
 La barra de dirección viene configurada escena a escena: música, efectos propios de cada lugar, reparto de figuras, ayudas de juego y el
-capítulo que toca leer. Motivos con fundido cruzado (investigación, tensión, persecución, pelea, los Mitos, desposeídos, melancolía), relojes
+capítulo que toca leer. La perspectiva de cada fondo está calibrada (horizonte, escala y puntos de suelo libres, medidos con
+puertas, mesas y barras de cada imagen), así que las figuras salen a su tamaño real según lo cerca o lejos que estén; el cuadro de
+selección de la ficha se queda en una casilla a los pies y lo que crece es la imagen (MR- Dirección 0.13.0 o posterior). Motivos con fundido cruzado (investigación, tensión, persecución, pelea, los Mitos, desposeídos, melancolía), relojes
 (**Hasta el 25 de julio**, **La deuda con el Manco**, **Salirse del tiesto**, **El influjo de Hastur**) e hitos con las pistas principales.
 
 ## Instalación en Foundry VTT v13
@@ -64,7 +68,7 @@ capítulo que toca leer. Motivos con fundido cruzado (investigación, tensión, 
    https://github.com/ManuRomera/mr-reputacion-castineira/releases/latest/download/module.json
    ```
 
-3. Crea o abre un mundo con **Call of Cthulhu 7th Edition (CoC7 8.x)** y activa el módulo. **MR- Dirección** es recomendado.
+3. Crea o abre un mundo con **Call of Cthulhu 7th Edition (CoC7 8.x)** y activa el módulo. **MR- Dirección** (0.13.0 o posterior) es recomendado.
 4. En un mundo vacío, la aventura se importa automáticamente. Si el mundo ya tiene contenido, el módulo pide confirmación. Empieza por el diario **00 · Cómo usar este módulo**.
 
 [Descarga manual en ZIP](https://github.com/ManuRomera/mr-reputacion-castineira/releases/latest).
@@ -77,6 +81,7 @@ python3 tools/texto.py      # texto del libro -> content/libro.json (con las tir
 python3 tools/ayudas.py     # ayudas de juego recortadas del PDF
 python3 tools/arte.py gen && python3 tools/arte.py post   # escenas y figuras (Codex), marca MR
 python3 tools/audio.py      # banda sonora (fuentes en «Trabajo CASTINEIRA/audio-fuentes»)
+python3 tools/perspectiva.py # (opcional) simula la perspectiva de cada escena con figuras reales
 python3 tools/foundry.py    # aventura + paquete de MR- Dirección
 node scripts/build.mjs      # compendio LevelDB y dist/mr-reputacion-castineira.zip
 ```

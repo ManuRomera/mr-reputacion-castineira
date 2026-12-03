@@ -1,5 +1,14 @@
 # Cambios
 
+## 1.1.0 — 3 de diciembre de 2026
+
+- **Perspectiva calibrada escena a escena en MR- Dirección.** Cada uno de los 30 fondos se ha medido con objetos de tamaño conocido
+  (puertas, mesas, barras, armarios, el ring…) para fijar su horizonte y su escala, y trae puntos de colocación sobre el suelo libre:
+  las figuras salen a la altura correcta y no subidas a mesas o taburetes. El porche del chalet de Los Molinos es un plano elevado.
+- **El cuadro de selección ya no crece con la figura**: se queda en una casilla a los pies y el tamaño va en la escala de la imagen
+  (requiere MR- Dirección 0.13.0 o posterior).
+- Comprobado en Foundry colocando el reparto de las 31 escenas.
+
 ## 1.0.1 — 2 de diciembre de 2026
 
 - Descripción actualizada en el gestor de módulos de Foundry VTT.
