@@ -56,7 +56,8 @@ Ediciones) para **La llamada de Cthulhu 7.ª edición**, completamente integrada
 La barra de dirección viene configurada escena a escena: música, efectos propios de cada lugar, reparto de figuras, ayudas de juego y el
 capítulo que toca leer. La perspectiva de cada fondo está calibrada (horizonte, escala y puntos de suelo libres, medidos con
 puertas, mesas y barras de cada imagen), así que las figuras salen a su tamaño real según lo cerca o lejos que estén; el cuadro de
-selección de la ficha se queda en una casilla a los pies y lo que crece es la imagen (MR- Dirección 0.13.0 o posterior). Motivos con fundido cruzado (investigación, tensión, persecución, pelea, los Mitos, desposeídos, melancolía), relojes
+selección de la ficha se queda en una casilla a los pies y lo que crece es la imagen (MR- Dirección 0.13.0 o posterior). En 28 escenas, los objetos de primer plano (mesas, barras, sillas, vitrinas, estatuas…) van en una baldosa
+por encima de las fichas, así que los personajes pueden quedar al otro lado del escritorio o de la barra, tapados en parte. Motivos con fundido cruzado (investigación, tensión, persecución, pelea, los Mitos, desposeídos, melancolía), relojes
 (**Hasta el 25 de julio**, **La deuda con el Manco**, **Salirse del tiesto**, **El influjo de Hastur**) e hitos con las pistas principales.
 
 ## Instalación en Foundry VTT v13
@@ -82,6 +83,7 @@ python3 tools/ayudas.py     # ayudas de juego recortadas del PDF
 python3 tools/arte.py gen && python3 tools/arte.py post   # escenas y figuras (Codex), marca MR
 python3 tools/audio.py      # banda sonora (fuentes en «Trabajo CASTINEIRA/audio-fuentes»)
 python3 tools/perspectiva.py # (opcional) simula la perspectiva de cada escena con figuras reales
+venv/bin/python tools/profundidad.py profundidad && venv/bin/python tools/profundidad.py recorte   # primeros planos
 python3 tools/foundry.py    # aventura + paquete de MR- Dirección
 node scripts/build.mjs      # compendio LevelDB y dist/mr-reputacion-castineira.zip
 ```

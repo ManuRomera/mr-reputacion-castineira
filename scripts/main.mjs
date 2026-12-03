@@ -46,6 +46,21 @@ async function importar({ preguntar = true } = {}) {
   game.journal.find((j) => j.flags?.[ID]?.clave === "guia")?.sheet.render(true);
 }
 
+/** Primer plano: baldosa con los objetos delanteros (mesas, barras, sillas…) por encima de las fichas, para que los personajes
+ *  queden detrás. Los mundos importados antes de la 1.2.0 no la tienen: se añade a cada escena del módulo que no la lleve. */
+async function primerosPlanos() {
+  let mapa;
+  try { mapa = await (await fetch(`modules/${ID}/content/primer-plano-escenas.json`)).json(); } catch { return; }
+  for (const scene of game.scenes) {
+    const src = mapa[scene.flags?.[ID]?.slug];
+    if (!src || scene.tiles.some((t) => t.flags?.[ID]?.primerPlano)) continue;
+    await scene.createEmbeddedDocuments("Tile", [{
+      texture: { src, alphaThreshold: 0.75 }, x: 0, y: 0, width: scene.width, height: scene.height, elevation: 0.5,
+      locked: true, occlusion: { mode: 0, alpha: 0 }, restrictions: { light: false, weather: false }, flags: { [ID]: { primerPlano: true } }
+    }]);
+  }
+}
+
 /** Portada del mundo: si no tiene fondo ni descripción, pone los del módulo. Nunca pisa lo que haya. */
 async function ponerPortada() {
   const cambios = {};
@@ -77,6 +92,6 @@ Hooks.once("ready", async () => {
   if (dir?.active && dir.api) await registrarDireccion(dir.api);
   game.modules.get(ID).api = { importar: () => importar({ preguntar: !mundoVacio() }) };
   if (!game.user.isGM) return;
-  if (importada()) return ponerPortada();
+  if (importada()) { await primerosPlanos(); return ponerPortada(); }
   await importar({ preguntar: !mundoVacio() });
 });

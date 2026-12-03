@@ -83,6 +83,11 @@ Cambios: recorte del final, bucle con fundido circular, compresión suave y norm
 | tragaperras | 499767 | felix.blume | Slot machine in a small casino (Chile) |
 | punetazo | 464492 | elynch0901 | Face/Body Being Punched |
 
+## Primeros planos
+
+Los recortes de primer plano se calcularon con mapas de profundidad del modelo **Depth Anything V2 (Base)**
+(Yang et al., 2024, https://github.com/DepthAnything/Depth-Anything-V2), licencia CC BY-NC 4.0: uso no comercial.
+
 ## Iconos
 
 Iconos de habilidades y armas del sistema CoC7 y de la biblioteca de iconos de Foundry VTT.

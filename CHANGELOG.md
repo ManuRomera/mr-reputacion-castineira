@@ -1,5 +1,15 @@
 # Cambios
 
+## 1.2.0 — 3 de diciembre de 2026
+
+- **Primer plano delante de las fichas.** En 28 escenas, los objetos que quedan cerca de la cámara (escritorios, mesas, barras,
+  taburetes, sillas, vitrinas, la silla de ruedas, la camilla, el mostrador de Afrodita, la tumba, las estatuas de Carcosa, los cubos
+  de basura y la cabina…) van en una baldosa por encima de las fichas: los personajes quedan al otro lado y tapados en parte.
+  El recorte sigue la silueta real de cada objeto, calculada con un mapa de profundidad del fondo.
+- Puntos de colocación detrás de esos objetos (Clara tras el escritorio del despacho, Dalmiro tras la mesa de su piso, los
+  investigadores tras la camilla del Anatómico…), con el tamaño correcto aunque los pies queden ocultos.
+- Los mundos importados con una versión anterior reciben las baldosas solos al cargar el mundo.
+
 ## 1.1.0 — 3 de diciembre de 2026
 
 - **Perspectiva calibrada escena a escena en MR- Dirección.** Cada uno de los 30 fondos se ha medido con objetos de tamaño conocido

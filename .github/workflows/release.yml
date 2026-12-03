@@ -25,7 +25,7 @@ jobs:
         run: |
           npm ci
           node scripts/build.mjs
-          for f in module.json packs/aventura/CURRENT scripts/main.mjs styles/mr-castineira.css lang/es.json content/direccion-es.json \
+          for f in module.json packs/aventura/CURRENT scripts/main.mjs styles/mr-castineira.css lang/es.json content/direccion-es.json content/primer-plano-escenas.json assets/primer-plano/06-despacho-fuencarral.webp \
                    assets/cover.webp assets/portada-mundo.webp assets/marca/mr-marca.webm assets/escenas/00-portada.webp \
                    assets/escenas/thumbs/00-portada.webp assets/actores/figuras/carrasco.webp assets/ayudas/ayuda-14.webp \
                    assets/audio/musica/tema-madrid-1986.ogg assets/audio/efectos/telefono.ogg assets/audio/ambientes/tormenta.ogg NOTICE.md; do
