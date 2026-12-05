@@ -439,14 +439,16 @@ ESC = [
 PRIMER = json.load(open(R / "content" / "primer-plano.json")) if (R / "content" / "primer-plano.json").exists() else {}
 
 
-def primer_plano(slug, img, w, h):
-    """Baldosa con el recorte del primer plano (tools/profundidad.py), del tamaño de la escena, a elevación 0,5:
-    por encima de las fichas (elevación 0) y por debajo de la marca animada. Bloqueada y sin desvanecerse."""
-    return {"_id": fid(f"tile:{slug}:primer-plano"), "texture": {"src": PRIMER[img], "scaleX": 1, "scaleY": 1, "tint": "#ffffff", "alphaThreshold": 0.75,
-                                                                 "fit": "fill", "anchorX": 0.5, "anchorY": 0.5},
-            "x": 0, "y": 0, "width": w, "height": h, "elevation": 0.5, "sort": 0, "rotation": 0, "alpha": 1, "hidden": False, "locked": True,
-            "restrictions": {"light": False, "weather": False}, "occlusion": {"mode": 0, "alpha": 0}, "video": {"loop": False, "autoplay": False, "volume": 0},
-            "flags": {MOD: {"primerPlano": True}}}
+def primeros_planos(slug, img, w, h):
+    """Objetos de primer plano (tools/profundidad.py): una baldosa por objeto, recortada a su silueta, a elevación = altura de su base
+    ×100. scripts/primer-plano.mjs da a cada ficha la elevación de sus pies ×100: quien está detrás del objeto queda tapado y quien está
+    delante, encima. La marca animada va por encima de todo (1000). Bloqueadas y sin desvanecerse."""
+    return [{"_id": fid(f"tile:{slug}:primer-plano:{n}"), "texture": {"src": o["src"], "scaleX": 1, "scaleY": 1, "tint": "#ffffff", "alphaThreshold": 0.75,
+                                                                     "fit": "fill", "anchorX": 0.5, "anchorY": 0.5},
+             "x": round(o["x"] * w), "y": round(o["y"] * h), "width": round(o["w"] * w), "height": round(o["h"] * h),
+             "elevation": round(o["base"] * 100, 2), "sort": 0, "rotation": 0, "alpha": 1, "hidden": False, "locked": True,
+             "restrictions": {"light": False, "weather": False}, "occlusion": {"mode": 0, "alpha": 0}, "video": {"loop": False, "autoplay": False, "volume": 0},
+             "flags": {MOD: {"primerPlano": o["base"]}}} for n, o in enumerate(PRIMER.get(img, []))]
 
 
 def escenas():
@@ -459,11 +461,9 @@ def escenas():
         mx, my, mw, mh = marca.caja_animada(w, h)
         tile = {"_id": fid(f"tile:{slug}"), "texture": {"src": A("marca/mr-marca.webm"), "scaleX": 1, "scaleY": 1, "tint": "#ffffff", "alphaThreshold": 0,
                                                          "fit": "fill", "anchorX": 0.5, "anchorY": 0.5},
-                "x": mx, "y": my, "width": mw, "height": mh, "elevation": 1, "sort": 0, "rotation": 0, "alpha": 1, "hidden": False, "locked": True,
+                "x": mx, "y": my, "width": mw, "height": mh, "elevation": 1000, "sort": 0, "rotation": 0, "alpha": 1, "hidden": False, "locked": True,
                 "restrictions": {"light": False, "weather": False}, "occlusion": {"mode": 0, "alpha": 0}, "video": {"loop": True, "autoplay": True, "volume": 0}, "flags": {}}
-        tiles = [tile]
-        if img in PRIMER:   # objetos de primer plano por encima de las fichas: los personajes quedan «detrás»
-            tiles.append(primer_plano(slug, img, w, h))
+        tiles = [tile] + primeros_planos(slug, img, w, h)
         out.append({"_id": fid(f"escena:{slug}"), "name": f"{i:02d} · {nombre}", "navName": nombre, "active": False, "navigation": i < 7, "navOrder": i,
                     "background": {"src": A(f"escenas/{img}.webp"), "anchorX": 0, "anchorY": 0, "offsetX": 0, "offsetY": 0, "scaleX": 1, "scaleY": 1, "tint": "#ffffff"},
                     "width": w, "height": h, "padding": 0, "backgroundColor": "#110d0a",
@@ -537,7 +537,7 @@ def direccion():
             "handouts": [{"ref": {"uuid": PAGINAS[f"ayuda:{n}"]}, "label": f"Ayuda {n} · {AYUDAS[n][0]}"} for n in ays],
             "notes": "", "thumb": A(f"escenas/thumbs/{img}.webp"), "stage": perspectiva.stage(img)})
     json.dump(pack, open(R / "content" / "direccion-es.json", "w"), ensure_ascii=False, indent=1)
-    # para el script: qué escena lleva qué primer plano (mundos importados antes de la 1.2.0 lo reciben al cargar)
+    # para el script: los objetos de primer plano de cada escena (los mundos importados con una versión anterior los reciben al cargar)
     json.dump({f"e{i:02d}": PRIMER[e[0]] for i, e in enumerate(ESC) if e[0] in PRIMER}, open(R / "content" / "primer-plano-escenas.json", "w"), indent=1)
     return pack
 

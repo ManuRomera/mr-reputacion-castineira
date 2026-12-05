@@ -1,30 +1,434 @@
 {
- "01-la-tormenta": "modules/mr-reputacion-castineira/assets/primer-plano/01-la-tormenta.webp",
- "02-el-pardo-claro": "modules/mr-reputacion-castineira/assets/primer-plano/02-el-pardo-claro.webp",
- "04-new-eden": "modules/mr-reputacion-castineira/assets/primer-plano/04-new-eden.webp",
- "05-almacen-ventilla": "modules/mr-reputacion-castineira/assets/primer-plano/05-almacen-ventilla.webp",
- "06-despacho-fuencarral": "modules/mr-reputacion-castineira/assets/primer-plano/06-despacho-fuencarral.webp",
- "07-hemeroteca": "modules/mr-reputacion-castineira/assets/primer-plano/07-hemeroteca.webp",
- "08-galerias-milan": "modules/mr-reputacion-castineira/assets/primer-plano/08-galerias-milan.webp",
- "09-despacho-ruben": "modules/mr-reputacion-castineira/assets/primer-plano/09-despacho-ruben.webp",
- "10-joyeria-grassy": "modules/mr-reputacion-castineira/assets/primer-plano/10-joyeria-grassy.webp",
- "11-recreativos": "modules/mr-reputacion-castineira/assets/primer-plano/11-recreativos.webp",
- "12-casa-celador": "modules/mr-reputacion-castineira/assets/primer-plano/12-casa-celador.webp",
- "13-chalet-los-molinos": "modules/mr-reputacion-castineira/assets/primer-plano/13-chalet-los-molinos.webp",
- "14-buhardilla": "modules/mr-reputacion-castineira/assets/primer-plano/14-buhardilla.webp",
- "15-pink-diamond": "modules/mr-reputacion-castineira/assets/primer-plano/15-pink-diamond.webp",
- "16-cuartel-los-molinos": "modules/mr-reputacion-castineira/assets/primer-plano/16-cuartel-los-molinos.webp",
- "17-iglesia-los-molinos": "modules/mr-reputacion-castineira/assets/primer-plano/17-iglesia-los-molinos.webp",
- "18-venta-montero": "modules/mr-reputacion-castineira/assets/primer-plano/18-venta-montero.webp",
- "19-sanatorio": "modules/mr-reputacion-castineira/assets/primer-plano/19-sanatorio.webp",
- "20-archivo-sanatorio": "modules/mr-reputacion-castineira/assets/primer-plano/20-archivo-sanatorio.webp",
- "21-el-penta": "modules/mr-reputacion-castineira/assets/primer-plano/21-el-penta.webp",
- "22-anatomico-forense": "modules/mr-reputacion-castineira/assets/primer-plano/22-anatomico-forense.webp",
- "23-almudena": "modules/mr-reputacion-castineira/assets/primer-plano/23-almudena.webp",
- "24-afrodita-films": "modules/mr-reputacion-castineira/assets/primer-plano/24-afrodita-films.webp",
- "25-residencia-castineira": "modules/mr-reputacion-castineira/assets/primer-plano/25-residencia-castineira.webp",
- "26-palacete-ruinas": "modules/mr-reputacion-castineira/assets/primer-plano/26-palacete-ruinas.webp",
- "27-carcosa-trono": "modules/mr-reputacion-castineira/assets/primer-plano/27-carcosa-trono.webp",
- "28-sueno-templo": "modules/mr-reputacion-castineira/assets/primer-plano/28-sueno-templo.webp",
- "29-callejon-malasana": "modules/mr-reputacion-castineira/assets/primer-plano/29-callejon-malasana.webp"
+ "01-la-tormenta": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/01-la-tormenta-1.webp",
+   "x": 0.11875,
+   "y": 0.7173611111111111,
+   "w": 0.6328125,
+   "h": 0.28194444444444444,
+   "base": 1.0
+  }
+ ],
+ "02-el-pardo-claro": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/02-el-pardo-claro-1.webp",
+   "x": 0.000390625,
+   "y": 0.6777777777777778,
+   "w": 0.631640625,
+   "h": 0.3215277777777778,
+   "base": 1.0
+  }
+ ],
+ "04-new-eden": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/04-new-eden-1.webp",
+   "x": 0.000390625,
+   "y": 0.3576388888888889,
+   "w": 0.548046875,
+   "h": 0.6416666666666667,
+   "base": 1.0
+  }
+ ],
+ "05-almacen-ventilla": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/05-almacen-ventilla-1.webp",
+   "x": 0.000390625,
+   "y": 0.8673611111111111,
+   "w": 0.398046875,
+   "h": 0.13194444444444445,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/05-almacen-ventilla-2.webp",
+   "x": 0.6328125,
+   "y": 0.8173611111111111,
+   "w": 0.366796875,
+   "h": 0.18194444444444444,
+   "base": 1.0
+  }
+ ],
+ "06-despacho-fuencarral": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/06-despacho-fuencarral-1.webp",
+   "x": 0.000390625,
+   "y": 0.5777777777777777,
+   "w": 0.68046875,
+   "h": 0.4215277777777778,
+   "base": 1.0
+  }
+ ],
+ "07-hemeroteca": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/07-hemeroteca-1.webp",
+   "x": 0.000390625,
+   "y": 0.5979166666666667,
+   "w": 0.741015625,
+   "h": 0.4013888888888889,
+   "base": 1.0
+  }
+ ],
+ "08-galerias-milan": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/08-galerias-milan-1.webp",
+   "x": 0.000390625,
+   "y": 0.39791666666666664,
+   "w": 0.867578125,
+   "h": 0.6013888888888889,
+   "base": 1.0
+  }
+ ],
+ "09-despacho-ruben": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/09-despacho-ruben-1.webp",
+   "x": 0.000390625,
+   "y": 0.4479166666666667,
+   "w": 0.99921875,
+   "h": 0.5513888888888889,
+   "base": 1.0
+  }
+ ],
+ "10-joyeria-grassy": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/10-joyeria-grassy-1.webp",
+   "x": 0.000390625,
+   "y": 0.4486111111111111,
+   "w": 0.42109375,
+   "h": 0.5506944444444445,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/10-joyeria-grassy-2.webp",
+   "x": 0.7484375,
+   "y": 0.4486111111111111,
+   "w": 0.251171875,
+   "h": 0.5506944444444445,
+   "base": 1.0
+  }
+ ],
+ "11-recreativos": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/11-recreativos-1.webp",
+   "x": 0.000390625,
+   "y": 0.7173611111111111,
+   "w": 0.22109375,
+   "h": 0.28194444444444444,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/11-recreativos-2.webp",
+   "x": 0.61875,
+   "y": 0.5375,
+   "w": 0.380859375,
+   "h": 0.4618055555555556,
+   "base": 1.0
+  }
+ ],
+ "12-casa-celador": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/12-casa-celador-1.webp",
+   "x": 0.000390625,
+   "y": 0.5777777777777777,
+   "w": 0.985546875,
+   "h": 0.4215277777777778,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/12-casa-celador-2.webp",
+   "x": 0.448828125,
+   "y": 0.42986111111111114,
+   "w": 0.23515625,
+   "h": 0.17291666666666666,
+   "base": 0.62
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/12-casa-celador-3.webp",
+   "x": 0.86640625,
+   "y": 0.4756944444444444,
+   "w": 0.133203125,
+   "h": 0.12708333333333333,
+   "base": 0.62
+  }
+ ],
+ "13-chalet-los-molinos": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/13-chalet-los-molinos-1.webp",
+   "x": 0.000390625,
+   "y": 0.6083333333333333,
+   "w": 0.42109375,
+   "h": 0.3909722222222222,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/13-chalet-los-molinos-2.webp",
+   "x": 0.898828125,
+   "y": 0.725,
+   "w": 0.10078125,
+   "h": 0.2743055555555556,
+   "base": 1.0
+  }
+ ],
+ "14-buhardilla": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/14-buhardilla-1.webp",
+   "x": 0.000390625,
+   "y": 0.11736111111111111,
+   "w": 0.301171875,
+   "h": 0.7854166666666667,
+   "base": 0.9
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/14-buhardilla-2.webp",
+   "x": 0.790625,
+   "y": 0.38125,
+   "w": 0.208984375,
+   "h": 0.43125,
+   "base": 0.81
+  }
+ ],
+ "15-pink-diamond": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/15-pink-diamond-1.webp",
+   "x": 0.000390625,
+   "y": 0.4486111111111111,
+   "w": 0.433203125,
+   "h": 0.5506944444444445,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/15-pink-diamond-2.webp",
+   "x": 0.76875,
+   "y": 0.6576388888888889,
+   "w": 0.230859375,
+   "h": 0.3416666666666667,
+   "base": 1.0
+  }
+ ],
+ "16-cuartel-los-molinos": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/16-cuartel-los-molinos-1.webp",
+   "x": 0.000390625,
+   "y": 0.5576388888888889,
+   "w": 0.791015625,
+   "h": 0.44166666666666665,
+   "base": 1.0
+  }
+ ],
+ "17-iglesia-los-molinos": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/17-iglesia-los-molinos-1.webp",
+   "x": 0.486328125,
+   "y": 0.5979166666666667,
+   "w": 0.51328125,
+   "h": 0.4013888888888889,
+   "base": 1.0
+  }
+ ],
+ "18-venta-montero": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/18-venta-montero-1.webp",
+   "x": 0.528515625,
+   "y": 0.4777777777777778,
+   "w": 0.47109375,
+   "h": 0.5215277777777778,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/18-venta-montero-2.webp",
+   "x": 0.000390625,
+   "y": 0.7173611111111111,
+   "w": 0.27109375,
+   "h": 0.28194444444444444,
+   "base": 1.0
+  }
+ ],
+ "19-sanatorio": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/19-sanatorio-1.webp",
+   "x": 0.038671875,
+   "y": 0.4979166666666667,
+   "w": 0.4328125,
+   "h": 0.5013888888888889,
+   "base": 1.0
+  }
+ ],
+ "20-archivo-sanatorio": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/20-archivo-sanatorio-1.webp",
+   "x": 0.66875,
+   "y": 0.5979166666666667,
+   "w": 0.330859375,
+   "h": 0.4013888888888889,
+   "base": 1.0
+  }
+ ],
+ "21-el-penta": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/21-el-penta-1.webp",
+   "x": 0.000390625,
+   "y": 0.5479166666666667,
+   "w": 0.37109375,
+   "h": 0.4513888888888889,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/21-el-penta-2.webp",
+   "x": 0.398828125,
+   "y": 0.0006944444444444445,
+   "w": 0.082421875,
+   "h": 0.9986111111111111,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/21-el-penta-3.webp",
+   "x": 0.83125,
+   "y": 0.6520833333333333,
+   "w": 0.168359375,
+   "h": 0.21041666666666667,
+   "base": 0.86
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/21-el-penta-4.webp",
+   "x": 0.61875,
+   "y": 0.8576388888888888,
+   "w": 0.380859375,
+   "h": 0.14166666666666666,
+   "base": 1.0
+  }
+ ],
+ "22-anatomico-forense": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/22-anatomico-forense-1.webp",
+   "x": 0.148828125,
+   "y": 0.5569444444444445,
+   "w": 0.65546875,
+   "h": 0.40555555555555556,
+   "base": 0.96
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/22-anatomico-forense-2.webp",
+   "x": 0.000390625,
+   "y": 0.6375,
+   "w": 0.380859375,
+   "h": 0.36180555555555555,
+   "base": 1.0
+  }
+ ],
+ "23-almudena": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/23-almudena-1.webp",
+   "x": 0.598828125,
+   "y": 0.5979166666666667,
+   "w": 0.40078125,
+   "h": 0.4013888888888889,
+   "base": 1.0
+  }
+ ],
+ "24-afrodita-films": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/24-afrodita-films-1.webp",
+   "x": 0.000390625,
+   "y": 0.4673611111111111,
+   "w": 0.3984375,
+   "h": 0.5319444444444444,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/24-afrodita-films-2.webp",
+   "x": 0.65859375,
+   "y": 0.4777777777777778,
+   "w": 0.341015625,
+   "h": 0.5215277777777778,
+   "base": 1.0
+  }
+ ],
+ "25-residencia-castineira": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/25-residencia-castineira-1.webp",
+   "x": 0.000390625,
+   "y": 0.46111111111111114,
+   "w": 0.341015625,
+   "h": 0.5381944444444444,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/25-residencia-castineira-2.webp",
+   "x": 0.80859375,
+   "y": 0.4576388888888889,
+   "w": 0.191015625,
+   "h": 0.3645833333333333,
+   "base": 0.82
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/25-residencia-castineira-3.webp",
+   "x": 0.248828125,
+   "y": 0.7576388888888889,
+   "w": 0.75078125,
+   "h": 0.24166666666666667,
+   "base": 1.0
+  }
+ ],
+ "26-palacete-ruinas": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/26-palacete-ruinas-1.webp",
+   "x": 0.000390625,
+   "y": 0.7375,
+   "w": 0.37109375,
+   "h": 0.26180555555555557,
+   "base": 1.0
+  }
+ ],
+ "27-carcosa-trono": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/27-carcosa-trono-1.webp",
+   "x": 0.000390625,
+   "y": 0.4173611111111111,
+   "w": 0.341015625,
+   "h": 0.5819444444444445,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/27-carcosa-trono-2.webp",
+   "x": 0.598828125,
+   "y": 0.43333333333333335,
+   "w": 0.40078125,
+   "h": 0.5659722222222222,
+   "base": 1.0
+  }
+ ],
+ "28-sueno-templo": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/28-sueno-templo-1.webp",
+   "x": 0.000390625,
+   "y": 0.0006944444444444445,
+   "w": 0.130859375,
+   "h": 0.9986111111111111,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/28-sueno-templo-2.webp",
+   "x": 0.86875,
+   "y": 0.0006944444444444445,
+   "w": 0.130859375,
+   "h": 0.9986111111111111,
+   "base": 1.0
+  }
+ ],
+ "29-callejon-malasana": [
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/29-callejon-malasana-1.webp",
+   "x": 0.000390625,
+   "y": 0.4979166666666667,
+   "w": 0.330859375,
+   "h": 0.5013888888888889,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reputacion-castineira/assets/primer-plano/29-callejon-malasana-2.webp",
+   "x": 0.75859375,
+   "y": 0.0006944444444444445,
+   "w": 0.241015625,
+   "h": 0.9986111111111111,
+   "base": 1.0
+  }
+ ]
 }

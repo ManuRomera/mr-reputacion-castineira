@@ -1,5 +1,24 @@
 # Cambios
 
+## 1.3.0 — 5 de diciembre de 2026
+
+- **Delante y detrás de verdad.** Cada objeto de primer plano es ahora una baldosa propia, recortada a su silueta y colocada a la
+  altura de su base. Cada ficha toma la altura de sus pies al colocarla y al moverla, así que tras la camilla del Anatómico, las sillas
+  del celador o el sillón de la residencia queda tapada, y si se pone delante queda encima. Antes, la baldosa única tapaba también a
+  quien estaba delante del objeto. La elevación no se muestra junto a la ficha.
+- Los recortes siguen la inclinación del suelo: el suelo que queda delante de una mesa o una barra ya no entra en la pieza ni
+  tapa los pies de las fichas. Las dos mesas del fondo del Penta van por separado.
+- La marca animada va por encima de todo.
+- Comprobado en Foundry VTT v13 (351) y v14 (371) con CoC7 8.16 y MR- Dirección 0.13.0.
+- Los mundos importados con una versión anterior se ponen al día solos al cargar: se cambia la baldosa antigua por las nuevas y se
+  ordenan las fichas que ya estaban puestas.
+
+*English.* **Proper in front and behind.** Every foreground object is now its own tile, cut to its silhouette and placed at the height
+of its base. Each token takes the height of its feet when it is placed or moved, so it is hidden behind the dissecting table, the
+caretaker's chairs or the residence armchair, and drawn on top when it stands in front. Before, the single full-scene tile also
+covered tokens standing in front of the object. The elevation is not shown next to the token. Cut-outs follow the slope of the floor, so the floor in front of a table or bar no longer
+covers tokens' feet. The animated MR mark sits above everything. Tested on Foundry VTT v13 (351) and v14 (371). Worlds imported with an earlier version are updated on load: the old tile is replaced and existing tokens are re-sorted.
+
 ## 1.2.0 — 3 de diciembre de 2026
 
 - **Primer plano delante de las fichas.** En 28 escenas, los objetos que quedan cerca de la cámara (escritorios, mesas, barras,

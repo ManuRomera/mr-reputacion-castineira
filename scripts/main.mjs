@@ -1,10 +1,13 @@
 // MR- La reputación del señor Castiñeira: importación de la aventura, paquete de MR- Dirección, piel de CoC7 y portada del mundo.
+import { registrarPrimerPlano, elevacionPies } from "./primer-plano.mjs";
+
 const ID = "mr-reputacion-castineira";
 const PACK = `${ID}.aventura`;
 const t = (k) => game.i18n.localize(`MRC.${k}`);
 const raiz = (x) => x?.[0] ?? x;
 
 Hooks.once("init", () => {
+  registrarPrimerPlano();
   game.settings.register(ID, "piel", {
     name: "MRC.Ajustes.piel.Name", hint: "MRC.Ajustes.piel.Hint", scope: "client", config: true, type: Boolean, default: true,
     onChange: (v) => document.body.classList.toggle("mrc-piel-on", v)
@@ -46,18 +49,29 @@ async function importar({ preguntar = true } = {}) {
   game.journal.find((j) => j.flags?.[ID]?.clave === "guia")?.sheet.render(true);
 }
 
-/** Primer plano: baldosa con los objetos delanteros (mesas, barras, sillas…) por encima de las fichas, para que los personajes
- *  queden detrás. Los mundos importados antes de la 1.2.0 no la tienen: se añade a cada escena del módulo que no la lleve. */
+/** Primeros planos: una baldosa por objeto delantero (mesas, barras, sillas…) a la altura de su base; las fichas toman la de sus pies
+ *  (primer-plano.mjs), así quien está detrás queda tapado y quien está delante, encima. Los mundos importados antes de la 1.3.0 se
+ *  ponen al día: fuera la baldosa única de la 1.2.0, la marca animada sube por encima de todo y las fichas ya puestas se reordenan. */
 async function primerosPlanos() {
   let mapa;
   try { mapa = await (await fetch(`modules/${ID}/content/primer-plano-escenas.json`)).json(); } catch { return; }
   for (const scene of game.scenes) {
-    const src = mapa[scene.flags?.[ID]?.slug];
-    if (!src || scene.tiles.some((t) => t.flags?.[ID]?.primerPlano)) continue;
-    await scene.createEmbeddedDocuments("Tile", [{
-      texture: { src, alphaThreshold: 0.75 }, x: 0, y: 0, width: scene.width, height: scene.height, elevation: 0.5,
-      locked: true, occlusion: { mode: 0, alpha: 0 }, restrictions: { light: false, weather: false }, flags: { [ID]: { primerPlano: true } }
-    }]);
+    const slug = scene.flags?.[ID]?.slug;
+    if (!slug) continue;
+    const marca = scene.tiles.filter((t) => t.texture.src?.endsWith("marca/mr-marca.webm") && t.elevation < 1000);
+    if (marca.length) await scene.updateEmbeddedDocuments("Tile", marca.map((t) => ({ _id: t.id, elevation: 1000 })));
+    const objetos = mapa[slug];
+    if (!objetos?.length || scene.tiles.some((t) => typeof t.flags?.[ID]?.primerPlano === "number")) continue;
+    const viejas = scene.tiles.filter((t) => t.flags?.[ID]?.primerPlano === true).map((t) => t.id);
+    if (viejas.length) await scene.deleteEmbeddedDocuments("Tile", viejas);
+    const W = scene.width, H = scene.height;
+    await scene.createEmbeddedDocuments("Tile", objetos.map((o) => ({
+      texture: { src: o.src, alphaThreshold: 0.75 }, x: Math.round(o.x * W), y: Math.round(o.y * H), width: Math.round(o.w * W),
+      height: Math.round(o.h * H), elevation: Math.round(o.base * 10000) / 100, locked: true, occlusion: { mode: 0, alpha: 0 },
+      restrictions: { light: false, weather: false }, flags: { [ID]: { primerPlano: o.base } }
+    })));
+    const fichas = scene.tokens.map((t) => ({ _id: t.id, elevation: elevacionPies(scene, t._source.x, t._source.y, t._source.height) }));
+    if (fichas.length) await scene.updateEmbeddedDocuments("Token", fichas, { mrPrimerPlano: true, animate: false });
   }
 }
 
