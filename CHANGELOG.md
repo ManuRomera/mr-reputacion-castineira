@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.3.1 — 19 de diciembre de 2026
+
+- **Primer plano sin cortes:** al mover una ficha o cambiar de ánimo, la elevación de los pies se ajusta cuando acaba la animación, en vez de cortarla. El fundido de *MR- Dirección* (0.18.3) entre ánimos y el desplazamiento de las fichas se ven ahora enteros. Probado en v13 y v14.
+
 ## 1.3.0 — 5 de diciembre de 2026
 
 - **Delante y detrás de verdad.** Cada objeto de primer plano es ahora una baldosa propia, recortada a su silueta y colocada a la
